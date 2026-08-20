@@ -1,0 +1,5 @@
+export { WelcomePage } from './pages/WelcomePage'
+export { BodyCheckPage } from './pages/BodyCheckPage'
+export { ArenaPage } from './pages/ArenaPage'
+export { ReportPage } from './pages/ReportPage'
+export { PreviousReportPage } from './pages/PreviousReportPage'

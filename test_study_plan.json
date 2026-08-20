@@ -1,0 +1,16 @@
+{
+  "title": "Test Study Plan",
+  "description": "Testing 10 topics",
+  "topics": [
+    {"title": "Algebra Basics"},
+    {"title": "Linear Equations"},
+    {"title": "Quadratic Functions"},
+    {"title": "Geometry Fundamentals"},
+    {"title": "Trigonometry Basics"},
+    {"title": "Calculus Introduction"},
+    {"title": "Statistics Overview"},
+    {"title": "Probability Theory"},
+    {"title": "Number Systems"},
+    {"title": "Set Theory"}
+  ]
+}

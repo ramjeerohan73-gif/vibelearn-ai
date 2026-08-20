@@ -1,0 +1,101 @@
+{
+  "subject": "Biology",
+  "topics": [
+    {
+      "id": "cell-structure",
+      "title": "Cell Structure",
+      "difficulty": "beginner",
+      "world_theme": "Cell Explorer",
+      "description": "Students enter a living cell and inspect organelles as interactive parts of a tiny biological city.",
+      "simulation_type": "3D",
+      "environment": {
+        "scene": "Inside a living cell",
+        "style": "Bright biological world with labeled organelles and animated cell activity"
+      },
+      "interactions": ["Open organelles", "Trace energy flow", "Label cell parts", "Zoom inside"],
+      "visual_elements": ["Nucleus glow", "Mitochondria pulses", "Cell membrane gates", "Cytoplasm movement"],
+      "ai_guide": {
+        "enabled": true,
+        "dialogue_style": "friendly teacher explaining in simple language"
+      },
+      "quiz": {
+        "enabled": true,
+        "questions": [
+          {
+            "q": "Which organelle is often called the control center of the cell?",
+            "options": ["Nucleus", "Mitochondria", "Cell membrane", "Cytoplasm"],
+            "answer": "Nucleus"
+          }
+        ]
+      },
+      "rewards": {
+        "xp": 100,
+        "badge": "Cell Explorer Badge"
+      }
+    },
+    {
+      "id": "human-body-systems",
+      "title": "Human Body Systems",
+      "difficulty": "beginner",
+      "world_theme": "Body Systems Mission",
+      "description": "Students travel through connected human body systems and solve balance missions.",
+      "simulation_type": "interactive",
+      "environment": {
+        "scene": "Human body system map",
+        "style": "Interactive medical exploration world with flowing signals"
+      },
+      "interactions": ["Trace organs", "Connect systems", "Observe signals", "Run missions"],
+      "visual_elements": ["Blood flow paths", "Nerve signals", "Breathing waves", "Organ system links"],
+      "ai_guide": {
+        "enabled": true,
+        "dialogue_style": "friendly teacher explaining in simple language"
+      },
+      "quiz": {
+        "enabled": true,
+        "questions": [
+          {
+            "q": "Which system carries oxygen and nutrients through the body?",
+            "options": ["Circulatory system", "Skeletal system", "Digestive system", "Integumentary system"],
+            "answer": "Circulatory system"
+          }
+        ]
+      },
+      "rewards": {
+        "xp": 100,
+        "badge": "Body Systems Badge"
+      }
+    },
+    {
+      "id": "genetics-basics",
+      "title": "Genetics Basics",
+      "difficulty": "beginner",
+      "world_theme": "DNA Code Lab",
+      "description": "Students explore DNA, genes, inheritance, and traits through an interactive code-like lab.",
+      "simulation_type": "interactive",
+      "environment": {
+        "scene": "DNA strand and inheritance lab",
+        "style": "Glowing genetics lab with base-pair matching and trait prediction"
+      },
+      "interactions": ["Pair DNA bases", "Mix parent traits", "Predict outcomes", "Decode genes"],
+      "visual_elements": ["DNA base pairs", "Trait cards", "Inheritance paths", "Gene code panels"],
+      "ai_guide": {
+        "enabled": true,
+        "dialogue_style": "friendly teacher explaining in simple language"
+      },
+      "quiz": {
+        "enabled": true,
+        "questions": [
+          {
+            "q": "Which base pairs with adenine in DNA?",
+            "options": ["Thymine", "Guanine", "Cytosine", "Protein"],
+            "answer": "Thymine"
+          }
+        ]
+      },
+      "rewards": {
+        "xp": 100,
+        "badge": "Genetics Starter Badge"
+      }
+    }
+  ]
+}

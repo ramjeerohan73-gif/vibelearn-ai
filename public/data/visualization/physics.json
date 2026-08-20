@@ -1,0 +1,101 @@
+{
+  "subject": "Physics",
+  "topics": [
+    {
+      "id": "force-and-motion",
+      "title": "Force and Motion",
+      "difficulty": "beginner",
+      "world_theme": "Motion Arena",
+      "description": "Students control pushes, pulls, mass, friction, speed, and acceleration in a playable motion world.",
+      "simulation_type": "interactive",
+      "environment": {
+        "scene": "Physics playground with moving objects and force arrows",
+        "style": "Clean 3D arena with motion trails and real-time measurement"
+      },
+      "interactions": ["Apply force", "Adjust mass", "Change friction", "Track velocity"],
+      "visual_elements": ["Force arrows", "Motion trails", "Velocity meter", "Friction surface"],
+      "ai_guide": {
+        "enabled": true,
+        "dialogue_style": "friendly teacher explaining in simple language"
+      },
+      "quiz": {
+        "enabled": true,
+        "questions": [
+          {
+            "q": "What happens when a larger force acts on the same mass?",
+            "options": ["Acceleration increases", "Mass disappears", "Speed always becomes zero", "Friction stops"],
+            "answer": "Acceleration increases"
+          }
+        ]
+      },
+      "rewards": {
+        "xp": 100,
+        "badge": "Motion Pilot Badge"
+      }
+    },
+    {
+      "id": "electricity",
+      "title": "Electricity",
+      "difficulty": "beginner",
+      "world_theme": "Circuit City",
+      "description": "Students build circuits and observe current, voltage, switches, and glowing components.",
+      "simulation_type": "interactive",
+      "environment": {
+        "scene": "Neon circuit board city",
+        "style": "Interactive circuit simulation with animated charge flow"
+      },
+      "interactions": ["Add battery", "Connect wires", "Toggle switch", "Observe current"],
+      "visual_elements": ["Moving charges", "Glowing wires", "Battery terminals", "Bulb brightness"],
+      "ai_guide": {
+        "enabled": true,
+        "dialogue_style": "friendly teacher explaining in simple language"
+      },
+      "quiz": {
+        "enabled": true,
+        "questions": [
+          {
+            "q": "What does a closed circuit allow?",
+            "options": ["Current flow", "No charge movement", "Broken wire only", "Gravity change"],
+            "answer": "Current flow"
+          }
+        ]
+      },
+      "rewards": {
+        "xp": 100,
+        "badge": "Circuit Builder Badge"
+      }
+    },
+    {
+      "id": "waves",
+      "title": "Waves",
+      "difficulty": "beginner",
+      "world_theme": "Wave Tunnel",
+      "description": "Students manipulate amplitude, wavelength, and frequency inside a dynamic wave field.",
+      "simulation_type": "animation",
+      "environment": {
+        "scene": "Tunnel filled with animated waves",
+        "style": "Colorful wave visualization with measurement overlays"
+      },
+      "interactions": ["Adjust amplitude", "Adjust frequency", "Compare waves", "Measure wavelength"],
+      "visual_elements": ["Wave crests", "Amplitude markers", "Frequency pulses", "Wavelength ruler"],
+      "ai_guide": {
+        "enabled": true,
+        "dialogue_style": "friendly teacher explaining in simple language"
+      },
+      "quiz": {
+        "enabled": true,
+        "questions": [
+          {
+            "q": "Which property measures wave height?",
+            "options": ["Amplitude", "Mass", "Voltage", "Density"],
+            "answer": "Amplitude"
+          }
+        ]
+      },
+      "rewards": {
+        "xp": 100,
+        "badge": "Wave Rider Badge"
+      }
+    }
+  ]
+}

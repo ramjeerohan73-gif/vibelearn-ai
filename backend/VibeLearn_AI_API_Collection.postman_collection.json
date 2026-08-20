@@ -1,0 +1,675 @@
+{
+  "info": {
+    "name": "VibeLearn AI Note Generator API",
+    "description": "Complete API collection for VibeLearn AI Document Intelligence System",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3001",
+      "type": "string"
+    },
+    {
+      "key": "token",
+      "value": "",
+      "type": "string",
+      "description": "JWT authentication token"
+    }
+  ],
+  "item": [
+    {
+      "name": "Authentication",
+      "item": [
+        {
+          "name": "Register User",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"test@example.com\",\n  \"password\": \"password123\",\n  \"full_name\": \"Test User\",\n  \"role\": \"student\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/auth/register",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "auth", "register"]
+            }
+          }
+        },
+        {
+          "name": "Login",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"test@example.com\",\n  \"password\": \"password123\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/auth/login",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "auth", "login"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "File Upload",
+      "item": [
+        {
+          "name": "Upload PDF File",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "file",
+                  "type": "file",
+                  "src": "/path/to/your/document.pdf"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/note-generator/upload",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "note-generator", "upload"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "File Status",
+      "item": [
+        {
+          "name": "Get File Status",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/note-generator/file/:fileId/status",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "note-generator", "file", ":fileId", "status"],
+              "variable": [
+                {
+                  "key": "fileId",
+                  "value": "your-file-id-here"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Content Analysis",
+      "item": [
+        {
+          "name": "Get Analysis Results",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/note-generator/file/:fileId/analysis",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "note-generator", "file", ":fileId", "analysis"],
+              "variable": [
+                {
+                  "key": "fileId",
+                  "value": "your-file-id-here"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Note Generation",
+      "item": [
+        {
+          "name": "Generate Summary Notes",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"mode\": \"summary\",\n  \"pageCount\": 0\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/note-generator/file/:fileId/generate",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "note-generator", "file", ":fileId", "generate"],
+              "variable": [
+                {
+                  "key": "fileId",
+                  "value": "your-file-id-here"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Generate Exam Notes",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"mode\": \"exam\",\n  \"pageCount\": 5\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/note-generator/file/:fileId/generate",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "note-generator", "file", ":fileId", "generate"],
+              "variable": [
+                {
+                  "key": "fileId",
+                  "value": "your-file-id-here"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Generate Revision Notes",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"mode\": \"revision\",\n  \"pageCount\": 0\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/note-generator/file/:fileId/generate",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "note-generator", "file", ":fileId", "generate"],
+              "variable": [
+                {
+                  "key": "fileId",
+                  "value": "your-file-id-here"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Generate Detailed Notes",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"mode\": \"detailed\",\n  \"pageCount\": 10\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/note-generator/file/:fileId/generate",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "note-generator", "file", ":fileId", "generate"],
+              "variable": [
+                {
+                  "key": "fileId",
+                  "value": "your-file-id-here"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Generate Crash Notes",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"mode\": \"crash\",\n  \"pageCount\": 0\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/note-generator/file/:fileId/generate",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "note-generator", "file", ":fileId", "generate"],
+              "variable": [
+                {
+                  "key": "fileId",
+                  "value": "your-file-id-here"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Notes Retrieval",
+      "item": [
+        {
+          "name": "Get Notes by ID",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/note-generator/notes/:notesId",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "note-generator", "notes", ":notesId"],
+              "variable": [
+                {
+                  "key": "notesId",
+                  "value": "your-notes-id-here"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Notes by File",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/note-generator/file/:fileId/notes",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "note-generator", "file", ":fileId", "notes"],
+              "variable": [
+                {
+                  "key": "fileId",
+                  "value": "your-file-id-here"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "PDF Export",
+      "item": [
+        {
+          "name": "Export Notes to PDF",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/note-generator/notes/:notesId/export/pdf",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "note-generator", "notes", ":notesId", "export", "pdf"],
+              "variable": [
+                {
+                  "key": "notesId",
+                  "value": "your-notes-id-here"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Additional Features",
+      "item": [
+        {
+          "name": "Copy Notes to Clipboard",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/note-generator/notes/:notesId/copy",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "note-generator", "notes", ":notesId", "copy"],
+              "variable": [
+                {
+                  "key": "notesId",
+                  "value": "your-notes-id-here"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Regenerate Notes",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"mode\": \"exam\",\n  \"pageCount\": 5\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/note-generator/notes/:notesId/regenerate",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "note-generator", "notes", ":notesId", "regenerate"],
+              "variable": [
+                {
+                  "key": "notesId",
+                  "value": "your-notes-id-here"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Export History",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/note-generator/export/history",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "note-generator", "export", "history"]
+            }
+          }
+        },
+        {
+          "name": "Get User Files",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/note-generator/files",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "note-generator", "files"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Enterprise Features",
+      "item": [
+        {
+          "name": "Get AI Providers",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/note-generator/ai/providers",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "note-generator", "ai", "providers"]
+            }
+          }
+        },
+        {
+          "name": "Switch AI Provider",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"provider\": \"openai\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/note-generator/ai/providers/switch",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "note-generator", "ai", "providers", "switch"]
+            }
+          }
+        },
+        {
+          "name": "Generate Visual Learning Elements",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"visualTypes\": [\"mindMap\", \"flowchart\", \"diagram\", \"table\"],\n  \"format\": \"json\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/note-generator/file/:fileId/visuals",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "note-generator", "file", ":fileId", "visuals"],
+              "variable": [
+                {
+                  "key": "fileId",
+                  "value": "your-file-id-here"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Job Status",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/note-generator/jobs/:jobId/status",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "note-generator", "jobs", ":jobId", "status"],
+              "variable": [
+                {
+                  "key": "jobId",
+                  "value": "your-job-id-here"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Queue Statistics",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/note-generator/queues/stats",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "note-generator", "queues", "stats"]
+            }
+          }
+        },
+        {
+          "name": "Get Storage Statistics",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/note-generator/storage/stats",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "note-generator", "storage", "stats"]
+            }
+          }
+        },
+        {
+          "name": "Security Health Check",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/note-generator/security/health",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "note-generator", "security", "health"]
+            }
+          }
+        },
+        {
+          "name": "Get Cache Statistics",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/note-generator/cache/stats",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "note-generator", "cache", "stats"]
+            }
+          }
+        },
+        {
+          "name": "Flush Cache (Admin)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/note-generator/cache/flush",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "note-generator", "cache", "flush"]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

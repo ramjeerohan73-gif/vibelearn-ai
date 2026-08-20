@@ -1,0 +1,131 @@
+{
+  "subject": "Chemistry",
+  "topics": [
+    {
+      "id": "atomic-structure-basics",
+      "title": "Atomic Structure Basics",
+      "difficulty": "beginner",
+      "world_theme": "Inside the Atom Universe",
+      "description": "Students shrink from a classroom into an atomic world with orbiting electrons and a glowing nucleus.",
+      "simulation_type": "3D",
+      "environment": {
+        "scene": "Classroom zoom into molecule, atom, and nucleus",
+        "style": "Immersive glowing atomic space with cinematic depth"
+      },
+      "interactions": [
+        "Add proton button",
+        "Add neutron button",
+        "Add electron button",
+        "Observe atom stability changes"
+      ],
+      "visual_elements": [
+        "Floating electrons orbiting nucleus",
+        "Glowing protons inside nucleus",
+        "Glowing neutrons inside nucleus",
+        "Camera zoom from classroom to nucleus"
+      ],
+      "ai_guide": {
+        "enabled": true,
+        "dialogue_style": "friendly teacher explaining in simple language"
+      },
+      "quiz": {
+        "enabled": true,
+        "questions": [
+          {
+            "q": "Which particle has a positive charge?",
+            "options": ["Proton", "Neutron", "Electron", "Molecule"],
+            "answer": "Proton"
+          }
+        ]
+      },
+      "rewards": {
+        "xp": 100,
+        "badge": "Atom Explorer Badge"
+      }
+    },
+    {
+      "id": "matter-and-its-states",
+      "title": "Matter and its States",
+      "difficulty": "beginner",
+      "world_theme": "Particle Universe Simulation",
+      "description": "Students explore solid, liquid, and gas by controlling particle motion, temperature, and pressure.",
+      "simulation_type": "interactive",
+      "environment": {
+        "scene": "Macro zoom into a particle world",
+        "style": "Real-time particle physics simulation with responsive motion"
+      },
+      "interactions": [
+        "Temperature slider",
+        "Pressure control",
+        "Particle speed changes",
+        "State identification challenge"
+      ],
+      "visual_elements": [
+        "Tightly packed solid particles",
+        "Flowing liquid particles",
+        "Fast random gas particles",
+        "Live temperature and pressure feedback"
+      ],
+      "ai_guide": {
+        "enabled": true,
+        "dialogue_style": "friendly teacher explaining in simple language"
+      },
+      "quiz": {
+        "enabled": true,
+        "questions": [
+          {
+            "q": "Which state has fast random particle movement?",
+            "options": ["Solid", "Liquid", "Gas", "Crystal"],
+            "answer": "Gas"
+          }
+        ]
+      },
+      "rewards": {
+        "xp": 100,
+        "badge": "Matter Master Badge"
+      }
+    },
+    {
+      "id": "chemical-bonding-basics",
+      "title": "Chemical Bonding Basics",
+      "difficulty": "beginner",
+      "world_theme": "Atom Connection Arena",
+      "description": "Students drag atoms together and watch electron transfer or sharing create ionic and covalent bonds.",
+      "simulation_type": "3D",
+      "environment": {
+        "scene": "Floating atoms in a space arena with energy fields",
+        "style": "Interactive glowing bond-formation simulation"
+      },
+      "interactions": [
+        "Drag atoms together",
+        "Electron transfer animation",
+        "Electron sharing system",
+        "Bond type identification"
+      ],
+      "visual_elements": [
+        "Floating atoms in space",
+        "Energy fields between atoms",
+        "Electron transfer trails",
+        "Electron sharing glow"
+      ],
+      "ai_guide": {
+        "enabled": true,
+        "dialogue_style": "friendly teacher explaining in simple language"
+      },
+      "quiz": {
+        "enabled": true,
+        "questions": [
+          {
+            "q": "Which bond forms when electrons are shared?",
+            "options": ["Ionic bond", "Covalent bond", "Metallic bond", "Magnetic bond"],
+            "answer": "Covalent bond"
+          }
+        ]
+      },
+      "rewards": {
+        "xp": 100,
+        "badge": "Bond Master Badge"
+      }
+    }
+  ]
+}

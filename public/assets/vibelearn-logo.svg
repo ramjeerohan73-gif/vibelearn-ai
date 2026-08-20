@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="400" height="200">
+  <defs>
+    <linearGradient id="neonGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#15F5BA"/>
+      <stop offset="50%" style="stop-color:#836FFF"/>
+      <stop offset="100%" style="stop-color:#15F5BA"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="200" fill="#0B0F14"/>
+  
+  <!-- Icon - Stylized V with particles -->
+  <g transform="translate(200, 70)" filter="url(#glow)">
+    <!-- Main V shape -->
+    <path d="M-30 20 L0 -20 L30 20" 
+          stroke="url(#neonGradient)" 
+          stroke-width="4" 
+          fill="none" 
+          stroke-linecap="round" 
+          stroke-linejoin="round"/>
+    <!-- Center dot -->
+    <circle cx="0" cy="0" r="6" fill="#15F5BA"/>
+    <!-- Particle accents -->
+    <circle cx="-40" cy="-10" r="2" fill="#836FFF"/>
+    <circle cx="40" cy="-10" r="2" fill="#836FFF"/>
+    <circle cx="-35" cy="25" r="1.5" fill="#15F5BA"/>
+    <circle cx="35" cy="25" r="1.5" fill="#15F5BA"/>
+  </g>
+  
+  <!-- Text -->
+  <text x="200" y="140" 
+        text-anchor="middle" 
+        font-family="'Poppins', 'Kanit', sans-serif" 
+        font-size="28" 
+        font-weight="600" 
+        fill="#F0F3FF"
+        filter="url(#glow)">
+    vibelearn-ai
+  </text>
+</svg>

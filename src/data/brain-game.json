@@ -1,0 +1,2032 @@
+{
+  "game": {
+    "title": "NeuroQuest: The Brain Adventure",
+    "version": "1.0.0",
+    "tagline": "Class 5-12 Science ke concepts se bana ek epic brain game",
+    "total_levels": 50,
+    "worlds": 5,
+    "xp_per_level": 100,
+    "lives": 3,
+    "rank_system": [
+      {
+        "rank": "Seedling",
+        "min_level": 1,
+        "max_level": 10,
+        "icon": "🌱"
+      },
+      {
+        "rank": "Explorer",
+        "min_level": 11,
+        "max_level": 20,
+        "icon": "🧭"
+      },
+      {
+        "rank": "Scholar",
+        "min_level": 21,
+        "max_level": 30,
+        "icon": "📚"
+      },
+      {
+        "rank": "Master",
+        "min_level": 31,
+        "max_level": 40,
+        "icon": "⚗️"
+      },
+      {
+        "rank": "Legend",
+        "min_level": 41,
+        "max_level": 50,
+        "icon": "🏆"
+      }
+    ]
+  },
+  "worlds": [
+    {
+      "world_id": 1,
+      "name": "Knowledge Forest",
+      "theme": "🌳 Ek jadu ka jungle jahan concepts trees mein chhupe hain",
+      "unlock_condition": "Game start",
+      "background_color": "#1a472a",
+      "accent_color": "#52b788",
+      "levels": [
+        {
+          "level": 1,
+          "title": "The Gravity Vine",
+          "type": "physics_puzzle",
+          "class": 5,
+          "topic": "Gravity & Force",
+          "science_concept": "Gravity ek force hai jo har cheez ko Earth ke center ki taraf khichti hai. Newton ka apple wali kahani — F = mg. Har object ek doosre ko attract karta hai, mass jitna zyada, force utni zyada.",
+          "story": "Tum ek jungle mein phas gaye ho. Ek rope vine se neeche utarna hai. Tune notice kiya ke bhaari log pehle girte hain — kyun?",
+          "challenge": {
+            "type": "sequence_sort",
+            "instruction": "3 objects ko unki falling speed ke order mein arrange karo (vacuum mein). Hint: vacuum mein gravity sabko same accelerate karti hai!",
+            "items": [
+              "Iron ball 10kg",
+              "Feather 1g",
+              "Book 500g"
+            ],
+            "correct_order": [
+              "All fall at same speed in vacuum"
+            ],
+            "twist": "Lekin air mein feather slow kyun hoti hai? Air resistance ka concept explore karo!",
+            "answer_reveal": "Vacuum mein sabka acceleration = 9.8 m/s² — mass matter nahi karta! Air mein feather ki surface area zyada hai, isliye drag force zyada hai."
+          },
+          "reward": {
+            "xp": 100,
+            "coins": 50,
+            "badge": "Gravity Gazer"
+          },
+          "stars_criteria": {
+            "3_stars": "Under 60 seconds",
+            "2_stars": "Under 120 seconds",
+            "1_star": "Completed"
+          }
+        },
+        {
+          "level": 2,
+          "title": "The Shadow Cipher",
+          "type": "light_puzzle",
+          "class": 6,
+          "topic": "Light & Shadows",
+          "science_concept": "Light straight line mein travel karti hai (rectilinear propagation). Shadow tab banta hai jab opaque object light block kare. Shadow ki size object-light distance pe depend karti hai.",
+          "story": "Jungle mein ek secret message likha hai — lekin sirf shadow se padhega! Torch aur trees use karke message decode karo.",
+          "challenge": {
+            "type": "angle_puzzle",
+            "instruction": "Sun 45° angle pe hai. 2 meter tall tree ka shadow kitna lamba hoga? Phir use karke chhupa hua letter dhundho.",
+            "correct_answer": "2 meters (tan 45° = 1, so shadow = tree height)",
+            "hidden_message": "Letter 'N' — next level ka hint",
+            "bonus": "Agar sun 30° pe ho to shadow = 2 × tan(60°) = 3.46 meters"
+          },
+          "reward": {
+            "xp": 120,
+            "coins": 60,
+            "badge": "Shadow Detective"
+          },
+          "stars_criteria": {
+            "3_stars": "Perfect angle calculation",
+            "2_stars": "1 mistake",
+            "1_star": "Completed with hints"
+          }
+        },
+        {
+          "level": 3,
+          "title": "The Water Riddle",
+          "type": "chemistry_puzzle",
+          "class": 7,
+          "topic": "Water & States of Matter",
+          "science_concept": "Water teen states mein exist karta hai: Solid (ice), Liquid (water), Gas (steam). Phase change mein latent heat involve hoti hai — temperature nahi badlti jab tak sari heat phase change mein use na ho jaye.",
+          "story": "Tum ek frozen lake ke paas ho. Ek trapped character ko free karna hai ice tod kar. Lekin agar galat temperature pe todte ho, sab dobara freeze ho jayega!",
+          "challenge": {
+            "type": "temperature_timeline",
+            "instruction": "Ice ko -20°C se steam (120°C) tak le jaane ka graph draw karo. 5 key points identify karo.",
+            "key_points": [
+              {
+                "temp": -20,
+                "state": "Solid Ice",
+                "process": "Heating solid"
+              },
+              {
+                "temp": 0,
+                "state": "Melting point",
+                "process": "Latent heat of fusion = 334 J/g"
+              },
+              {
+                "temp": "0 to 100",
+                "state": "Liquid Water",
+                "process": "Heating liquid"
+              },
+              {
+                "temp": 100,
+                "state": "Boiling point",
+                "process": "Latent heat of vaporization = 2260 J/g"
+              },
+              {
+                "temp": 120,
+                "state": "Steam",
+                "process": "Superheated steam"
+              }
+            ],
+            "brain_twist": "Water ka latent heat of vaporization itna zyada kyun hai? Hydrogen bonds! Ye bonds todne ke liye bohut energy chahiye."
+          },
+          "reward": {
+            "xp": 130,
+            "coins": 65,
+            "badge": "Phase Changer"
+          },
+          "stars_criteria": {
+            "3_stars": "All 5 points correct",
+            "2_stars": "3-4 correct",
+            "1_star": "Completed"
+          }
+        },
+        {
+          "level": 4,
+          "title": "The Acid-Base Maze",
+          "type": "chemistry_navigation",
+          "class": 8,
+          "topic": "Acids, Bases & pH",
+          "science_concept": "pH scale 0-14 hoti hai. 7 = neutral (water), <7 = acidic, >7 = basic/alkaline. Indicators color change karte hain: litmus red in acid, blue in base. Strong acid + strong base = salt + water (neutralization).",
+          "story": "Ek chemical maze mein phas gaye ho! Har door par ek liquid hai. Tum sirf bases se guzar sakte ho (kyunki tumhare paas alkaline boots hain 😄). Wrong door = tum dissolve ho jaoge!",
+          "challenge": {
+            "type": "navigation_puzzle",
+            "maze_doors": [
+              {
+                "door": "A",
+                "substance": "Lemon juice",
+                "pH": 2,
+                "correct": false
+              },
+              {
+                "door": "B",
+                "substance": "Baking soda solution",
+                "pH": 8.3,
+                "correct": true
+              },
+              {
+                "door": "C",
+                "substance": "Vinegar",
+                "pH": 2.5,
+                "correct": false
+              },
+              {
+                "door": "D",
+                "substance": "Milk of magnesia",
+                "pH": 10.5,
+                "correct": true
+              },
+              {
+                "door": "E",
+                "substance": "Cola drink",
+                "pH": 3,
+                "correct": false
+              },
+              {
+                "door": "F",
+                "substance": "Soap solution",
+                "pH": 9,
+                "correct": true
+              }
+            ],
+            "exit_sequence": [
+              "B",
+              "D",
+              "F"
+            ],
+            "indicator": "Tumhare boots ka color: RED agar acid, BLUE agar base"
+          },
+          "reward": {
+            "xp": 140,
+            "coins": 70,
+            "badge": "pH Navigator"
+          },
+          "stars_criteria": {
+            "3_stars": "No wrong door",
+            "2_stars": "1 wrong door",
+            "1_star": "Completed"
+          }
+        },
+        {
+          "level": 5,
+          "title": "The Cell Kingdom",
+          "type": "biology_builder",
+          "class": 8,
+          "topic": "Cell Structure & Function",
+          "science_concept": "Cell life ka basic unit hai. Plant cell mein cell wall, chloroplast, large vacuole hoti hai. Animal cell mein centrioles hote hain. Nucleus = brain of cell (DNA store karta hai). Mitochondria = powerhouse (ATP banata hai).",
+          "story": "Tumhara character ek magical kingdom mein shrink ho gaya hai — cell size tak! Ab city rebuild karni hai. Har building ek organelle represent karti hai.",
+          "challenge": {
+            "type": "city_builder",
+            "instruction": "6 organelles ko sahi function se match karke city mein place karo",
+            "organelles": [
+              {
+                "name": "Nucleus",
+                "building": "City Hall",
+                "function": "Controls all activities, stores DNA blueprint",
+                "plant": true,
+                "animal": true
+              },
+              {
+                "name": "Mitochondria",
+                "building": "Power Plant",
+                "function": "Generates energy (ATP) through cellular respiration",
+                "plant": true,
+                "animal": true
+              },
+              {
+                "name": "Chloroplast",
+                "building": "Solar Farm",
+                "function": "Photosynthesis — converts sunlight to glucose",
+                "plant": true,
+                "animal": false
+              },
+              {
+                "name": "Cell Wall",
+                "building": "Outer Boundary Wall",
+                "function": "Gives rigid structure and protection (made of cellulose)",
+                "plant": true,
+                "animal": false
+              },
+              {
+                "name": "Ribosome",
+                "building": "Factory",
+                "function": "Protein synthesis",
+                "plant": true,
+                "animal": true
+              },
+              {
+                "name": "Vacuole",
+                "building": "Water Tank",
+                "function": "Stores water, maintains turgor pressure",
+                "plant": true,
+                "animal": true
+              }
+            ],
+            "brain_twist": "Ek plant cell aur ek animal cell ki city design mein kya difference hoga?"
+          },
+          "reward": {
+            "xp": 150,
+            "coins": 75,
+            "badge": "Cell Architect"
+          },
+          "stars_criteria": {
+            "3_stars": "All 6 correct + plant/animal difference identified",
+            "2_stars": "5 correct",
+            "1_star": "4+ correct"
+          }
+        },
+        {
+          "level": 6,
+          "title": "The Mini Boss: Forest Guardian",
+          "type": "boss_battle",
+          "class": "5-8",
+          "topic": "Mixed: Gravity, Light, Water, pH, Cells",
+          "story": "Forest Guardian ne sabka knowledge test karna hai! 5 rapid challenges — har ek 30 seconds mein solve karo.",
+          "boss_challenges": [
+            {
+              "q": "Vacuum mein 1kg aur 100kg ball ek saath girate hain — kaun pehle girta hai?",
+              "a": "Both at same time (g = 9.8 m/s² for both)"
+            },
+            {
+              "q": "Substance ka pH 3 hai — ye acid hai ya base? Litmus kya color dikhayega?",
+              "a": "Acid — Red litmus"
+            },
+            {
+              "q": "Water 0°C pe freeze kyun hota hai lekin temperature 0 se neeche nahi jaata jab tak sari ice na bane?",
+              "a": "Latent heat of fusion — energy is used to break molecular bonds, not raise temperature"
+            },
+            {
+              "q": "Plant cell mein wo organelle jo animal cell mein nahi hota energy production ke liye?",
+              "a": "Chloroplast"
+            },
+            {
+              "q": "Sun 60° angle pe hai, 4m tree ka shadow kitna lamba?",
+              "a": "4/tan(60°) = 2.31 meters"
+            }
+          ],
+          "reward": {
+            "xp": 300,
+            "coins": 200,
+            "badge": "Forest Conqueror",
+            "unlock": "World 2"
+          }
+        }
+      ]
+    },
+    {
+      "world_id": 2,
+      "name": "Challenge Desert",
+      "theme": "🏜️ Scorching heat mein hidden treasures aur science mysteries",
+      "unlock_condition": "Complete World 1",
+      "background_color": "#7f4f24",
+      "accent_color": "#e9c46a",
+      "levels": [
+        {
+          "level": 7,
+          "title": "The Electricity Storm",
+          "type": "circuit_puzzle",
+          "class": 9,
+          "topic": "Electricity & Circuits",
+          "science_concept": "Ohm's Law: V = IR (Voltage = Current × Resistance). Series circuit mein current same rehta hai, voltage divide hota hai. Parallel circuit mein voltage same rehti hai, current divide hoti hai.",
+          "story": "Desert mein ek abandoned lab mili! Uski electricity restore karni hai. Galat connection = explosion (game over). Sahi connection = hidden treasure unlock!",
+          "challenge": {
+            "type": "circuit_builder",
+            "given": "12V battery, 3 bulbs (each 4 ohm resistance)",
+            "tasks": [
+              {
+                "task": "Series circuit banao — total resistance, current, voltage across each bulb nikalo",
+                "solution": {
+                  "total_resistance": "12 ohm",
+                  "current": "1A",
+                  "voltage_each": "4V"
+                }
+              },
+              {
+                "task": "Parallel circuit banao — total resistance, total current nikalo",
+                "solution": {
+                  "total_resistance": "1.33 ohm",
+                  "total_current": "9A",
+                  "voltage_each": "12V"
+                }
+              },
+              {
+                "task": "Konsa circuit zyada power consume karega?",
+                "solution": "Parallel — kyunki total current zyada hai (P = VI)"
+              }
+            ]
+          },
+          "reward": {
+            "xp": 160,
+            "coins": 80,
+            "badge": "Circuit Breaker"
+          }
+        },
+        {
+          "level": 8,
+          "title": "The Magnetic Compass Quest",
+          "type": "physics_exploration",
+          "class": 9,
+          "topic": "Magnetism & Electromagnetism",
+          "science_concept": "Electromagnetic induction: Changing magnetic field creates current (Faraday's law). Right-hand rule: current direction se magnetic field direction pata chalta hai. Fleming's rules motor/generator ke liye.",
+          "story": "Compass kaam nahi kar raha! Desert mein lost ho gaye. Ek wire aur battery use karke khud ka electromagnet banao aur north find karo.",
+          "challenge": {
+            "type": "electromagnet_simulation",
+            "steps": [
+              {
+                "step": 1,
+                "action": "Wire ko nail ke around 20 coils mein wrap karo",
+                "concept": "More coils = stronger magnet"
+              },
+              {
+                "step": 2,
+                "action": "Battery connect karo — observe magnetic field direction",
+                "concept": "Right-hand rule: curl fingers in current direction, thumb points to North pole"
+              },
+              {
+                "step": 3,
+                "action": "Coil double karo — field kya hoga?",
+                "concept": "Field strength doubles"
+              },
+              {
+                "step": 4,
+                "action": "Battery reverse karo — kya hoga?",
+                "concept": "North and South poles switch"
+              }
+            ],
+            "final_puzzle": "Agar 100 coils, 2A current, iron core — ye electromagnet 500g steel door ko utha sakta hai ya nahi? (Hint: F ∝ NI where N=turns, I=current)"
+          },
+          "reward": {
+            "xp": 170,
+            "coins": 85,
+            "badge": "Magnetic Mind"
+          }
+        },
+        {
+          "level": 9,
+          "title": "The Chemical Reaction Race",
+          "type": "chemistry_reaction",
+          "class": 9,
+          "topic": "Chemical Reactions & Equations",
+          "science_concept": "Law of Conservation of Mass: reactants ki total mass = products ki total mass. Chemical equations balance karni hoti hain. Exothermic reactions heat release karti hain, endothermic heat absorb karti hain.",
+          "story": "Desert mein ek race hai! Dono racers ek chemical reaction use kar rahe hain fuel ke liye. Tum decide karo kaun zyada powerful fuel bana raha hai — aur equation balance karo taake koi cheating na ho!",
+          "challenge": {
+            "type": "equation_balancing_race",
+            "equations": [
+              {
+                "unbalanced": "H2 + O2 → H2O",
+                "balanced": "2H2 + O2 → 2H2O",
+                "type": "Exothermic - Combustion",
+                "energy_released": "286 kJ/mol"
+              },
+              {
+                "unbalanced": "Fe + O2 → Fe2O3",
+                "balanced": "4Fe + 3O2 → 2Fe2O3",
+                "type": "Exothermic - Oxidation (rusting)",
+                "energy_released": "824 kJ/mol"
+              },
+              {
+                "unbalanced": "CaCO3 → CaO + CO2",
+                "balanced": "CaCO3 → CaO + CO2 (already balanced)",
+                "type": "Endothermic - Decomposition",
+                "energy_absorbed": "178 kJ/mol"
+              }
+            ],
+            "race_challenge": "Sabse zyada energy release karne wala reaction identify karo — wo racer jeeta!"
+          },
+          "reward": {
+            "xp": 175,
+            "coins": 90,
+            "badge": "Reaction Racer"
+          }
+        },
+        {
+          "level": 10,
+          "title": "The DNA Decode",
+          "type": "biology_code_breaking",
+          "class": 10,
+          "topic": "DNA, Genetics & Heredity",
+          "science_concept": "DNA double helix hai — A-T aur G-C base pairs. mRNA transcription ke baad translation se protein banta hai. Mendel ke laws: dominant/recessive traits. Punnett square se offspring probability nikaalte hain.",
+          "story": "Desert mein ek ancient lab mili! Wahan ek encrypted message hai — DNA code mein! Decode karo aur hidden treasure ki location jaano.",
+          "challenge": {
+            "type": "dna_decoding",
+            "dna_strand": "ATGCTAGCTAGC",
+            "tasks": [
+              {
+                "task": "Complementary DNA strand likho",
+                "solution": "TACGATCGATCG"
+              },
+              {
+                "task": "mRNA transcript banao",
+                "solution": "AUGCUAGCUAGC"
+              },
+              {
+                "task": "Codons identify karo (har 3 letters)",
+                "solution": "AUG-CUA-GCU-AGC"
+              },
+              {
+                "task": "AUG = Start codon — protein synthesis start! Ye message decode karta hai: N-O-R-T-H",
+                "solution": "Treasure is to the NORTH!"
+              }
+            ],
+            "genetics_bonus": "Agar ek parent Tt (tall) aur dusra tt (short) ho to Punnett square se kitne percent bachche tall honge?",
+            "genetics_answer": "50% Tt (tall) + 50% tt (short) — 50% chance tall"
+          },
+          "reward": {
+            "xp": 180,
+            "coins": 95,
+            "badge": "DNA Decoder"
+          }
+        },
+        {
+          "level": 11,
+          "title": "The Motion Equation Sprint",
+          "type": "physics_calculation",
+          "class": 9,
+          "topic": "Laws of Motion & Equations",
+          "science_concept": "Newton's 3 Laws: 1) Inertia — object rest ya motion mein rehta hai jab tak force na lage. 2) F = ma — force = mass × acceleration. 3) Every action has equal and opposite reaction. Kinematic equations: v = u+at, s = ut + ½at², v² = u² + 2as",
+          "story": "Ek desert car race chal rahi hai! Tumhara car driver physics se speed calculate karta hai — GPS kaam nahi karta! Help him win.",
+          "challenge": {
+            "type": "kinematics_race",
+            "scenario": "Car starts from rest, accelerates at 5 m/s² for 10 seconds",
+            "questions": [
+              {
+                "q": "Final velocity?",
+                "solution": "v = u + at = 0 + 5×10 = 50 m/s",
+                "points": 25
+              },
+              {
+                "q": "Distance covered?",
+                "solution": "s = ut + ½at² = 0 + ½×5×100 = 250 m",
+                "points": 25
+              },
+              {
+                "q": "Agar car ka mass 1000kg hai to net force kitni thi?",
+                "solution": "F = ma = 1000×5 = 5000 N",
+                "points": 25
+              },
+              {
+                "q": "Brakes lagao — 50 m/s se 0 tak 100m mein. Deceleration?",
+                "solution": "v²=u²+2as → 0=2500+2a×100 → a = -12.5 m/s²",
+                "points": 25
+              }
+            ]
+          },
+          "reward": {
+            "xp": 185,
+            "coins": 100,
+            "badge": "Motion Master"
+          }
+        },
+        {
+          "level": 12,
+          "title": "The Periodic Table Treasure Hunt",
+          "type": "chemistry_exploration",
+          "class": 10,
+          "topic": "Periodic Table & Atomic Structure",
+          "science_concept": "Periodic table elements atomic number se arrange hain. Periods = horizontal rows (electron shells), Groups = vertical columns (similar properties). Alkali metals (Group 1) reactive hote hain. Noble gases (Group 18) unreactive. Atomic structure: protons+neutrons = nucleus, electrons = shells.",
+          "story": "Periodic table ek treasure map hai! Har element ek clue hai. 5 clues follow karo aur desert ka greatest treasure dhundho.",
+          "challenge": {
+            "type": "treasure_hunt_clues",
+            "clues": [
+              {
+                "clue_no": 1,
+                "riddle": "Mein Group 1, Period 2 mein hoon. Mera atomic number 3. Mein kya hoon?",
+                "answer": "Lithium (Li)",
+                "treasure_direction": "Go East"
+              },
+              {
+                "clue_no": 2,
+                "riddle": "Mera atomic number 8. Mein tumhari saans mein hoon. Meri valency 2 hai.",
+                "answer": "Oxygen (O)",
+                "treasure_direction": "Go North"
+              },
+              {
+                "clue_no": 3,
+                "riddle": "Mein noble gas hoon — Period 2 mein. Mera atomic number 10.",
+                "answer": "Neon (Ne)",
+                "treasure_direction": "Go West"
+              },
+              {
+                "clue_no": 4,
+                "riddle": "Mera electron configuration 2,8,2 hai. Mein alkaline earth metal hoon.",
+                "answer": "Magnesium (Mg) — atomic number 12",
+                "treasure_direction": "Go South"
+              },
+              {
+                "clue_no": 5,
+                "riddle": "Center mein khodo! Ye element life ka base hai — Group 14, Period 2",
+                "answer": "Carbon (C) — atomic number 6",
+                "treasure_direction": "DIG HERE!"
+              }
+            ]
+          },
+          "reward": {
+            "xp": 190,
+            "coins": 150,
+            "badge": "Periodic Pioneer"
+          }
+        },
+        {
+          "level": 13,
+          "title": "The Mini Boss: Desert Sphinx",
+          "type": "boss_battle",
+          "class": "9-10",
+          "topic": "Mixed: Electricity, Magnetism, Reactions, DNA, Motion",
+          "story": "Desert Sphinx 3 riddles poochta hai — jawab do ya stone ho jao!",
+          "boss_challenges": [
+            {
+              "q": "12V battery, 4 ohm resistance — current kya hogi? Aur power?",
+              "a": "I = V/R = 3A; P = VI = 36W"
+            },
+            {
+              "q": "2H2 + O2 → 2H2O — is reaction mein kitne molecules of oxygen ek molecule of water banane mein use hote hain?",
+              "a": "0.5 molecule O2 (1 mol O2 se 2 mol H2O)"
+            },
+            {
+              "q": "Car 20m/s se chalta hai, 4 m/s² deceleration — kitne seconds mein rukta hai?",
+              "a": "v=u+at → 0=20-4t → t=5 seconds"
+            }
+          ],
+          "reward": {
+            "xp": 350,
+            "coins": 250,
+            "badge": "Sphinx Slayer",
+            "unlock": "World 3"
+          }
+        }
+      ]
+    },
+    {
+      "world_id": 3,
+      "name": "Master Mountain",
+      "theme": "🏔️ Challenging peaks jahan advanced concepts chhupe hain",
+      "unlock_condition": "Complete World 2",
+      "background_color": "#1b2838",
+      "accent_color": "#7986cb",
+      "levels": [
+        {
+          "level": 14,
+          "title": "The Wave Frequency Climb",
+          "type": "physics_wave_puzzle",
+          "class": 11,
+          "topic": "Waves, Sound & Frequency",
+          "science_concept": "Wave equation: v = fλ (velocity = frequency × wavelength). Sound speed in air = 340 m/s. Doppler effect: source aata hai to frequency high (high pitch), jaata hai to low. Resonance: natural frequency match hone par amplitude max.",
+          "story": "Mountain climb karte waqt ek mysterious cave mili. Andar jaane ke liye correct sound frequency generate karni hai — wrong frequency se cave collapse!",
+          "challenge": {
+            "type": "frequency_puzzle",
+            "cave_lock": "Cave ka resonant frequency 440 Hz hai (A note)",
+            "tasks": [
+              {
+                "task": "Agar sound speed 340 m/s hai to wavelength kya hogi?",
+                "solution": "λ = v/f = 340/440 = 0.77 meters"
+              },
+              {
+                "task": "Ek train 100 m/s speed pe aa rahi hai, 440 Hz whistle bajati hai. Tumhe kya frequency sunai degi?",
+                "solution": "f' = f(v/(v-vs)) = 440(340/240) = 623 Hz (Doppler effect)"
+              },
+              {
+                "task": "Cave mein echo 0.6 seconds baad aaya. Cave ka wall kitna door hai?",
+                "solution": "d = (v×t)/2 = (340×0.6)/2 = 102 meters"
+              }
+            ]
+          },
+          "reward": {
+            "xp": 200,
+            "coins": 100,
+            "badge": "Wave Rider"
+          }
+        },
+        {
+          "level": 15,
+          "title": "The Thermodynamics Forge",
+          "type": "physics_thermal",
+          "class": 11,
+          "topic": "Thermodynamics & Heat Transfer",
+          "science_concept": "1st Law: Energy conserved (ΔU = Q - W). 2nd Law: Entropy always increases. Heat transfer: Conduction (solid), Convection (fluid), Radiation (no medium). Specific heat capacity: Q = mcΔT.",
+          "story": "Mountain pe ek ancient forge mili. Blacksmith dragon ka sword banana chahta hai — lekin sahi temperature maintain karni hai. Physics se temperature calculate karo!",
+          "challenge": {
+            "type": "heat_calculation_forge",
+            "materials": [
+              {
+                "metal": "Iron sword blank",
+                "mass": "2 kg",
+                "initial_temp": "20°C",
+                "specific_heat": "450 J/kg°C"
+              },
+              {
+                "target": "Heat to 1538°C (iron melting point)",
+                "q": "How much heat energy needed?",
+                "solution": "Q = mcΔT = 2 × 450 × (1538-20) = 1,366,200 J ≈ 1.37 MJ"
+              }
+            ],
+            "cooling_challenge": {
+              "task": "Sword ko 1538°C se 500°C tak cool karna hai — convection cooling use karenge. Rate 100°C/minute. Kitne minutes?",
+              "solution": "Time = ΔT/rate = (1538-500)/100 = 10.38 minutes"
+            },
+            "radiation_bonus": "Kya tum sun ke bina heat pata laga sakte ho? Stefan-Boltzmann law: P = σAT⁴ — hotter object more radiation emit karta hai!"
+          },
+          "reward": {
+            "xp": 210,
+            "coins": 105,
+            "badge": "Thermal Forge Master"
+          }
+        },
+        {
+          "level": 16,
+          "title": "The Organic Chemistry Lab Escape",
+          "type": "chemistry_escape_room",
+          "class": 11,
+          "topic": "Organic Chemistry — Hydrocarbons",
+          "science_concept": "Organic chemistry: Carbon compounds. Alkanes (CnH2n+2) — saturated, single bonds. Alkenes (CnH2n) — unsaturated, double bond. Alkynes — triple bond. Functional groups change properties: -OH (alcohol), -COOH (acid), -NH2 (amine).",
+          "story": "Mountain lab mein band ho gaye! 4 doors hain — har door ek organic compound se lock hai. Sahi compound identify karo aur escape karo!",
+          "challenge": {
+            "type": "escape_room_organic",
+            "doors": [
+              {
+                "door": "A",
+                "clue": "Mera formula C2H6 hai. Mein ek alkane hoon.",
+                "compound": "Ethane",
+                "correct": true,
+                "unlocks": "First lock"
+              },
+              {
+                "door": "B",
+                "clue": "Mera formula C2H4 hai. Mujhe margerine banane ke liye hydrogenate karte hain.",
+                "compound": "Ethylene (Ethene)",
+                "correct": true,
+                "unlocks": "Second lock"
+              },
+              {
+                "door": "C",
+                "clue": "Mein alcohol hoon — party drink nahi, fuel! Formula C2H5OH.",
+                "compound": "Ethanol",
+                "correct": true,
+                "unlocks": "Third lock"
+              },
+              {
+                "door": "D",
+                "clue": "Mein vinegar mein hoon — formula CH3COOH. Mera functional group -COOH hai.",
+                "compound": "Acetic Acid (Ethanoic acid)",
+                "correct": true,
+                "unlocks": "EXIT!"
+              }
+            ]
+          },
+          "reward": {
+            "xp": 215,
+            "coins": 110,
+            "badge": "Organic Escapist"
+          }
+        },
+        {
+          "level": 17,
+          "title": "The Evolution Time Machine",
+          "type": "biology_timeline",
+          "class": 11,
+          "topic": "Evolution & Natural Selection",
+          "science_concept": "Darwin ka Natural Selection: Variation → Struggle for existence → Survival of fittest → Inheritance. Mutations create variation. Adaptations help survival. Fossil record evolution ka evidence hai. Homologous organs = common ancestor.",
+          "story": "Mountain pe ek time machine mili! Lekin timeline scrambled hai. Darwin ki theory use karke events ko sahi order mein arrange karo nahi to machine explode ho jayegi!",
+          "challenge": {
+            "type": "timeline_arrange",
+            "scrambled_events": [
+              "Mammals evolve",
+              "First multicellular organisms",
+              "Dinosaurs extinct",
+              "Life begins (prokaryotes)",
+              "First land plants",
+              "Humans evolve",
+              "Cambrian explosion",
+              "Photosynthesis begins"
+            ],
+            "correct_order": [
+              {
+                "event": "Life begins (prokaryotes)",
+                "years_ago": "3.8 billion"
+              },
+              {
+                "event": "Photosynthesis begins",
+                "years_ago": "2.7 billion"
+              },
+              {
+                "event": "First multicellular organisms",
+                "years_ago": "600 million"
+              },
+              {
+                "event": "Cambrian explosion",
+                "years_ago": "540 million"
+              },
+              {
+                "event": "First land plants",
+                "years_ago": "470 million"
+              },
+              {
+                "event": "Dinosaurs extinct",
+                "years_ago": "66 million"
+              },
+              {
+                "event": "Mammals evolve",
+                "years_ago": "200 million"
+              },
+              {
+                "event": "Humans evolve",
+                "years_ago": "300,000"
+              }
+            ],
+            "darwin_twist": "Peppered moth ka example: Industrial revolution ke baad dark moths zyada survive kyon karne lage?"
+          },
+          "reward": {
+            "xp": 220,
+            "coins": 115,
+            "badge": "Evolution Witness"
+          }
+        },
+        {
+          "level": 18,
+          "title": "The Optics Observatory",
+          "type": "physics_optics",
+          "class": 11,
+          "topic": "Optics — Lenses & Mirrors",
+          "science_concept": "Mirror formula: 1/v + 1/u = 1/f. Lens formula same. Magnification m = -v/u. Concave mirror: real inverted image (except when object inside f — virtual, erect). Convex lens: converging. Snell's law: n1 sin θ1 = n2 sin θ2.",
+          "story": "Mountain ke top pe ek abandoned observatory hai! Telescope repair karo aur stars observe karo. Lekin lenses sahi place karne ke liye optics formulas solve karni hongi!",
+          "challenge": {
+            "type": "optics_repair",
+            "lens_problems": [
+              {
+                "problem": "Concave mirror, f = -20cm, object at -60cm. Image kahan?",
+                "solution": "1/v = 1/f - 1/u = 1/-20 - 1/-60 = -3/60 + 1/60 = -2/60; v = -30cm (real, inverted)"
+              },
+              {
+                "problem": "Convex lens, f = +10cm, object at -30cm. Magnification?",
+                "solution": "1/v = 1/f + 1/u = 1/10 + 1/-30 = 3/30-1/30 = 2/30; v=15cm; m = -v/u = -15/-30 = +0.5"
+              },
+              {
+                "problem": "Light ray water (n=1.33) se air (n=1) mein jaata hai, angle 30°. Refracted angle?",
+                "solution": "1.33 × sin30° = 1 × sinθ → sinθ = 0.665 → θ = 41.7°"
+              }
+            ]
+          },
+          "reward": {
+            "xp": 225,
+            "coins": 120,
+            "badge": "Star Observer"
+          }
+        },
+        {
+          "level": 19,
+          "title": "The Quantum Realm Portal",
+          "type": "modern_physics",
+          "class": 12,
+          "topic": "Atomic Physics & Quantum Mechanics Intro",
+          "science_concept": "Bohr model: electrons orbit in fixed shells. Energy levels: E = -13.6/n² eV. Photon energy E = hf. Photoelectric effect: light ejects electrons (Einstein). de Broglie wavelength: λ = h/mv. Quantum numbers.",
+          "story": "Mountain ke through ek quantum portal mila! Iske andar jawab dene honge atomic riddles ke — quantum world mein sab kuch uncertain hai (Heisenberg!)",
+          "challenge": {
+            "type": "quantum_riddles",
+            "riddles": [
+              {
+                "riddle": "Hydrogen atom mein electron n=3 se n=1 mein jaata hai. Photon ki energy?",
+                "solution": "E = 13.6(1/1² - 1/3²) = 13.6(1 - 1/9) = 13.6 × 8/9 = 12.09 eV"
+              },
+              {
+                "riddle": "Photoelectric effect mein work function 2 eV, aane wale photon ki energy 5 eV. Electron ki max kinetic energy?",
+                "solution": "KE = E - φ = 5 - 2 = 3 eV"
+              },
+              {
+                "riddle": "Ek electron 10⁶ m/s se move kar raha hai. Uski de Broglie wavelength? (h = 6.63×10⁻³⁴, m = 9.1×10⁻³¹)",
+                "solution": "λ = h/mv = 6.63×10⁻³⁴/(9.1×10⁻³¹ × 10⁶) = 7.3×10⁻¹⁰ m = 0.73 nm"
+              }
+            ]
+          },
+          "reward": {
+            "xp": 230,
+            "coins": 125,
+            "badge": "Quantum Traveler"
+          }
+        },
+        {
+          "level": 20,
+          "title": "The Mountain Boss: The Titan of Science",
+          "type": "boss_battle_mega",
+          "class": "11-12",
+          "topic": "Mixed: Waves, Thermodynamics, Organic Chemistry, Evolution, Optics, Quantum",
+          "story": "Titan sabse bada brain test lega! 6 challenges, each from a different domain. Ek bhi galat — Titan wins!",
+          "boss_challenges": [
+            {
+              "q": "Sound 340 m/s pe travel karta hai. 170 Hz frequency par wavelength?",
+              "a": "λ = 340/170 = 2 meters"
+            },
+            {
+              "q": "1 kg paani 20°C se 100°C tak heat karo. Kitni energy? (c = 4200 J/kg°C)",
+              "a": "Q = 1 × 4200 × 80 = 336,000 J = 336 kJ"
+            },
+            {
+              "q": "C3H8 alkane hai ya alkene? Formula check karo.",
+              "a": "Alkane (CnH2n+2 = C3H8 ✓)"
+            },
+            {
+              "q": "Darwin ke according mutations random hain ya directed?",
+              "a": "Random — natural selection unhe filter karta hai"
+            },
+            {
+              "q": "Convex lens f=15cm, object 45cm door. Image distance?",
+              "a": "1/v = 1/15 - 1/45 = 3/45-1/45 = 2/45; v = 22.5 cm"
+            },
+            {
+              "q": "Hydrogen ground state energy? (n=1)",
+              "a": "E = -13.6/1² = -13.6 eV"
+            }
+          ],
+          "reward": {
+            "xp": 500,
+            "coins": 400,
+            "badge": "Mountain Titan Defeated",
+            "unlock": "World 4"
+          }
+        }
+      ]
+    },
+    {
+      "world_id": 4,
+      "name": "Volcano of Experts",
+      "theme": "🌋 Extreme challenges — yahan sirf mast dimag log pohanchtey hain",
+      "unlock_condition": "Complete World 3",
+      "background_color": "#3d0000",
+      "accent_color": "#ff6b35",
+      "levels": [
+        {
+          "level": 21,
+          "title": "The Nuclear Reactor",
+          "type": "nuclear_physics",
+          "class": 12,
+          "topic": "Nuclear Physics — Fission & Fusion",
+          "science_concept": "Nuclear fission: heavy nucleus split (U-235 + neutron → Ba + Kr + 3 neutrons + energy). Mass defect: Δm convert to energy via E=mc². Fusion: light nuclei combine (H + H → He) — sun ka source. Half life: N = N₀(½)^(t/T½).",
+          "story": "Volcano ke andar ek nuclear reactor malfunction kar gaya! Control rods adjust karni hain — physics ke bina reactor melt down!",
+          "challenge": {
+            "type": "reactor_control",
+            "problems": [
+              {
+                "problem": "U-235 ki mass defect 0.2 amu hai. Kitni energy release hogi? (1 amu = 931.5 MeV)",
+                "solution": "E = 0.2 × 931.5 = 186.3 MeV per fission"
+              },
+              {
+                "problem": "Radioactive sample ka half life 5 years hai. 100g se 12.5g reh jaye to kitne saal guzre?",
+                "solution": "100→50→25→12.5 = 3 half-lives = 15 years"
+              },
+              {
+                "problem": "Chain reaction mein 1 fission se 3 neutrons nikle, har neutron 1 fission kare. 4th generation mein kitne fissions?",
+                "solution": "3^4 = 81 fissions (exponential growth!)"
+              }
+            ]
+          },
+          "reward": {
+            "xp": 250,
+            "coins": 130,
+            "badge": "Nuclear Engineer"
+          }
+        },
+        {
+          "level": 22,
+          "title": "The Semiconductor Circuit War",
+          "type": "electronics",
+          "class": 12,
+          "topic": "Semiconductors & Electronics",
+          "science_concept": "Semiconductors: Si, Ge — band gap between valence and conduction band. p-type: acceptor impurity (B, Al). n-type: donor impurity (P, As). p-n junction diode: forward bias = current flows. Transistor: amplifier/switch.",
+          "story": "Volcano ne electromagnetic pulse fire kiya! Sabke phones/computers dead hain. Circuit repair karo using semiconductor knowledge — save the world's communication!",
+          "challenge": {
+            "type": "semiconductor_repair",
+            "tasks": [
+              {
+                "task": "Silicon mein Boron dope kiya — p-type ya n-type? Majority carriers?",
+                "solution": "p-type — majority carriers: holes (Boron has 3 valence electrons vs Silicon 4)"
+              },
+              {
+                "task": "p-n junction ko forward bias mein connect kiya — 0.7V threshold. 5V battery lagayi, 100 ohm resistance. Current?",
+                "solution": "V_diode = 0.7V, V_R = 4.3V, I = 4.3/100 = 43 mA"
+              },
+              {
+                "task": "NPN transistor mein base current 50 μA, β = 100. Collector current?",
+                "solution": "Ic = β × Ib = 100 × 50μA = 5 mA"
+              }
+            ]
+          },
+          "reward": {
+            "xp": 255,
+            "coins": 135,
+            "badge": "Silicon Savior"
+          }
+        },
+        {
+          "level": 23,
+          "title": "The Electrochemistry Vault",
+          "type": "chemistry_electrochemical",
+          "class": 12,
+          "topic": "Electrochemistry — Cells & Electrolysis",
+          "science_concept": "Galvanic cell: spontaneous reaction → electricity. Electrolytic cell: electricity → non-spontaneous reaction. Nernst equation: E = E° - (RT/nF)lnQ. Faraday's laws: mass deposited ∝ charge passed.",
+          "story": "Vault ka lock electrochemical cell se operate hota hai! Sahi EMF generate karo — zyada ya kam toh alarm aur lava!",
+          "challenge": {
+            "type": "electrochemistry_vault",
+            "cell_problem": {
+              "setup": "Zn-Cu Daniel cell. E°(Zn/Zn²⁺) = 0.76V, E°(Cu/Cu²⁺) = 0.34V",
+              "tasks": [
+                {
+                  "task": "Standard EMF calculate karo",
+                  "solution": "E°cell = E°cathode - E°anode = 0.34 - (-0.76) = 1.10 V"
+                },
+                {
+                  "task": "Electrolysis mein 2A current 30 min flow karti hai. Cu deposited mass? (Cu atomic mass = 63.5, n=2, F=96500)",
+                  "solution": "m = (M × I × t)/(n × F) = (63.5 × 2 × 1800)/(2 × 96500) = 1.18 g"
+                }
+              ]
+            }
+          },
+          "reward": {
+            "xp": 260,
+            "coins": 140,
+            "badge": "Electrochemist Elite"
+          }
+        },
+        {
+          "level": 24,
+          "title": "The Nervous System Hack",
+          "type": "biology_neuroscience",
+          "class": 12,
+          "topic": "Nervous System & Neural Signals",
+          "science_concept": "Neuron: dendrites (input) → cell body → axon → synapse. Action potential: resting -70mV, depolarization to +40mV via Na⁺ influx, repolarization via K⁺ efflux. Synaptic transmission: neurotransmitters (acetylcholine, dopamine). Reflex arc: fastest response.",
+          "story": "Volcano ki heat ne ek scientist ka nervous system affect kar diya! Tum nano-robot ban ke neural pathway repair karo. Galat signal = paralysis!",
+          "challenge": {
+            "type": "neural_pathway_repair",
+            "tasks": [
+              {
+                "task": "Resting potential maintain karne ke liye Na⁺/K⁺ pump ratio kya hai?",
+                "solution": "3 Na⁺ out : 2 K⁺ in per cycle — maintains -70mV resting potential"
+              },
+              {
+                "task": "Action potential sequence arrange karo: Repolarization → Resting → Depolarization → Hyperpolarization",
+                "solution": "Resting (-70mV) → Depolarization (+40mV) → Repolarization (-70mV) → Hyperpolarization (-90mV) → Back to Resting"
+              },
+              {
+                "task": "Reflex arc mein stimulus se response tak kitne neurons involved hain minimum?",
+                "solution": "3 neurons minimum: Sensory neuron → Interneuron (spinal cord) → Motor neuron"
+              }
+            ],
+            "brain_twist": "Dopamine aur serotonin mein kya difference hai? Dono brain mein kya role play karte hain?"
+          },
+          "reward": {
+            "xp": 265,
+            "coins": 145,
+            "badge": "Neural Hacker"
+          }
+        },
+        {
+          "level": 25,
+          "title": "The Calculus Dimension Rift",
+          "type": "mathematics_calculus",
+          "class": 12,
+          "topic": "Calculus — Differentiation & Integration in Physics",
+          "science_concept": "Differentiation: rate of change (velocity = dx/dt, acceleration = dv/dt). Integration: area under curve (displacement = ∫v dt, work = ∫F dx). Chain rule, product rule. In physics: SHM, projectile motion use calculus.",
+          "story": "Volcano ne ek dimension rift khi! Calculus se sahi values nikalo warna dimension collapse ho jayega.",
+          "challenge": {
+            "type": "calculus_dimension",
+            "problems": [
+              {
+                "problem": "x(t) = 3t² + 2t + 1. Velocity at t=2?",
+                "solution": "v = dx/dt = 6t + 2. At t=2: v = 14 m/s"
+              },
+              {
+                "problem": "F(x) = 5x². Work done from x=0 to x=3?",
+                "solution": "W = ∫₀³ 5x² dx = [5x³/3]₀³ = 5×27/3 = 45 J"
+              },
+              {
+                "problem": "SHM: x = A sin(ωt). Acceleration express karo.",
+                "solution": "v = dx/dt = Aω cos(ωt); a = dv/dt = -Aω² sin(ωt) = -ω²x"
+              }
+            ]
+          },
+          "reward": {
+            "xp": 270,
+            "coins": 150,
+            "badge": "Calculus Dimensionist"
+          }
+        },
+        {
+          "level": 26,
+          "title": "The Chemical Bonding Battleground",
+          "type": "chemistry_bonding",
+          "class": 11,
+          "topic": "Chemical Bonding — Ionic, Covalent, Metallic",
+          "science_concept": "Ionic bond: electron transfer (metal + non-metal). Covalent bond: electron sharing. VSEPR theory: electron pairs repel — determines shape. Bond polarity: electronegativity difference. Hybridization: sp, sp², sp³.",
+          "story": "Volcano ke chemical battleground mein atoms war kar rahe hain! Tum mediator ho — sahi bond type identify karo aur peace restore karo.",
+          "challenge": {
+            "type": "bonding_battle",
+            "molecules": [
+              {
+                "molecule": "NaCl",
+                "bond_type": "Ionic",
+                "reason": "Na (metal) gives e⁻ to Cl (non-metal)",
+                "shape": "Crystal lattice"
+              },
+              {
+                "molecule": "H2O",
+                "bond_type": "Polar covalent",
+                "hybridization": "sp³",
+                "shape": "Bent/V-shape (104.5°)",
+                "reason": "O has 2 lone pairs pushing bond angle down from tetrahedral 109.5°"
+              },
+              {
+                "molecule": "CH4",
+                "bond_type": "Non-polar covalent",
+                "hybridization": "sp³",
+                "shape": "Tetrahedral (109.5°)",
+                "reason": "4 equal C-H bonds, no net dipole"
+              },
+              {
+                "molecule": "BF3",
+                "bond_type": "Polar covalent",
+                "hybridization": "sp²",
+                "shape": "Trigonal planar (120°)",
+                "reason": "3 bond pairs, no lone pairs on B"
+              },
+              {
+                "molecule": "CO2",
+                "bond_type": "Non-polar (but bonds are polar)",
+                "hybridization": "sp",
+                "shape": "Linear (180°)",
+                "reason": "Two polar C=O bonds cancel out"
+              }
+            ]
+          },
+          "reward": {
+            "xp": 275,
+            "coins": 155,
+            "badge": "Bond Breaker"
+          }
+        },
+        {
+          "level": 27,
+          "title": "The Ecosystem Survival Challenge",
+          "type": "biology_ecology",
+          "class": 12,
+          "topic": "Ecology & Ecosystem Dynamics",
+          "science_concept": "Food chain energy: 10% rule (90% lost at each level). Biogeochemical cycles: Carbon, Nitrogen, Water. Ecological pyramids: numbers, biomass, energy. Biodiversity: species richness. Succession: primary vs secondary.",
+          "story": "Volcano eruption ne ecosystem destroy kar diya! Tum ecologist ho — rebuild karo. Galat decision se food chain collapse aur mass extinction!",
+          "challenge": {
+            "type": "ecosystem_rebuild",
+            "food_chain": "Grass → Grasshoppers → Frogs → Snakes → Hawks",
+            "tasks": [
+              {
+                "task": "Grass mein 10,000 J energy hai. Hawk tak kitni energy pohanchegi?",
+                "solution": "10,000 → 1,000 → 100 → 10 → 1 J (10% rule, 4 transfers)"
+              },
+              {
+                "task": "Frogs extinct ho gaye. Food chain pe kya effect?",
+                "solution": "Grasshoppers overpopulate (no predator) → grass destroyed; Snakes starve → Hawks starve — trophic cascade"
+              },
+              {
+                "task": "Nitrogen cycle mein nitrogen fixation kaun karta hai?",
+                "solution": "Nitrogen-fixing bacteria (Rhizobium in legume roots) — N2 → NH3 → usable form"
+              }
+            ]
+          },
+          "reward": {
+            "xp": 280,
+            "coins": 160,
+            "badge": "Ecosystem Engineer"
+          }
+        },
+        {
+          "level": 28,
+          "title": "The Probability Matrix",
+          "type": "mathematics_probability",
+          "class": 12,
+          "topic": "Probability & Statistics",
+          "science_concept": "Conditional probability: P(A|B) = P(A∩B)/P(B). Bayes theorem. Binomial distribution: P(X=r) = nCr × p^r × q^(n-r). Normal distribution: 68-95-99.7 rule. Standard deviation, variance.",
+          "story": "Volcano ke andar ek gambling matrix hai — survival depends on probability! Calculate sahi odds aur escape karo.",
+          "challenge": {
+            "type": "probability_survival",
+            "problems": [
+              {
+                "problem": "Ek bag mein 5 red, 3 blue, 2 green balls hain. Bina replacement ke 2 red balls nikalne ki probability?",
+                "solution": "P = (5/10) × (4/9) = 20/90 = 2/9 ≈ 0.222"
+              },
+              {
+                "problem": "Fair coin 5 times toss karo. Exactly 3 heads ki probability?",
+                "solution": "P = 5C3 × (0.5)³ × (0.5)² = 10 × 0.125 × 0.25 = 0.3125 = 31.25%"
+              },
+              {
+                "problem": "Disease test 95% accurate. 1% population mein disease hai. Test positive aaya — actual disease hone ki probability? (Bayes)",
+                "solution": "P(D|+) = (0.95×0.01)/[(0.95×0.01)+(0.05×0.99)] = 0.0095/0.0590 = 16.1%! (Counter-intuitive)"
+              }
+            ]
+          },
+          "reward": {
+            "xp": 285,
+            "coins": 165,
+            "badge": "Probability Prophet"
+          }
+        },
+        {
+          "level": 29,
+          "title": "The Electromagnetic Induction Engine",
+          "type": "physics_em_induction",
+          "class": 12,
+          "topic": "Electromagnetic Induction & AC Circuits",
+          "science_concept": "Faraday's law: EMF = -dΦ/dt. Lenz's law: induced current opposes change. AC generator: E = E₀ sinωt. Transformer: V1/V2 = N1/N2. RLC circuit: resonance at ω = 1/√LC.",
+          "story": "Volcano ki energy se ek generator chalana hai — world ko power dene ke liye. Lekin sahi calculations ke bina generator burn out!",
+          "challenge": {
+            "type": "generator_power",
+            "problems": [
+              {
+                "problem": "Circular coil, 100 turns, r=0.1m, B = 0.5T rotate at 50 Hz. Max EMF?",
+                "solution": "E₀ = NBAω = 100 × 0.5 × π(0.01) × 2π×50 = 100 × 0.5 × 0.0314 × 314 = 493 V"
+              },
+              {
+                "problem": "Step-up transformer: 220V input, 2200V output. Turns ratio?",
+                "solution": "N2/N1 = V2/V1 = 2200/220 = 10:1"
+              },
+              {
+                "problem": "RLC series circuit: L=0.1H, C=100μF. Resonant frequency?",
+                "solution": "f = 1/(2π√LC) = 1/(2π√0.01) = 1/(2π×0.1) = 1.59 Hz"
+              }
+            ]
+          },
+          "reward": {
+            "xp": 290,
+            "coins": 170,
+            "badge": "Induction Inventor"
+          }
+        },
+        {
+          "level": 30,
+          "title": "Volcano Boss: The Inferno Mastermind",
+          "type": "boss_battle_ultimate",
+          "class": "11-12",
+          "topic": "Mixed Advanced: Nuclear, Semiconductors, Electrochemistry, Calculus, EM",
+          "story": "Volcano ka ultimate boss — Inferno Mastermind! 5 expert-level questions. Ek galat = restart from level 21!",
+          "boss_challenges": [
+            {
+              "q": "U-235 half life 7×10⁸ years. Abhi 1kg hai — 2.1×10⁹ years baad kitna bachega?",
+              "a": "3 half-lives → 1kg → 0.5 → 0.25 → 0.125 kg = 125 grams"
+            },
+            {
+              "q": "p-n junction reverse bias mein kyun current nahi flow karti?",
+              "a": "Depletion region widen ho jaata hai — potential barrier increase — majority carriers block"
+            },
+            {
+              "q": "y = x³ - 3x² + 2x. Critical points (dy/dx = 0) kahan?",
+              "a": "dy/dx = 3x²-6x+2 = 0 → x = (6±√(36-24))/6 = (6±√12)/6 = 1±1/√3"
+            },
+            {
+              "q": "AC circuit mein Z = 100Ω, R = 60Ω. Reactance X kya hai?",
+              "a": "X = √(Z²-R²) = √(10000-3600) = √6400 = 80 Ω"
+            },
+            {
+              "q": "Faraday electrolysis: 0.5A current, 1 hour, Al deposit karo. Mass? (Al: M=27, n=3, F=96500)",
+              "a": "m = MIt/nF = 27×0.5×3600/(3×96500) = 48600/289500 = 0.168 g"
+            }
+          ],
+          "reward": {
+            "xp": 700,
+            "coins": 600,
+            "badge": "Inferno Conqueror",
+            "unlock": "World 5 — The Final Castle"
+          }
+        }
+      ]
+    },
+    {
+      "world_id": 5,
+      "name": "The Final Castle — Legend's Realm",
+      "theme": "🏰 Yahan pohancha to truly ek Legend ho — pure interdisciplinary mega challenges",
+      "unlock_condition": "Complete World 4",
+      "background_color": "#0a0a2e",
+      "accent_color": "#ffd700",
+      "levels": [
+        {
+          "level": 31,
+          "title": "The Reality Equation",
+          "type": "interdisciplinary_mega",
+          "class": "11-12",
+          "topic": "Special Relativity & Modern Physics",
+          "science_concept": "Einstein's Special Relativity: E = mc². Time dilation: t' = t/√(1-v²/c²). Length contraction. Mass-energy equivalence. Light speed constant for all observers. GPS satellites need relativity corrections!",
+          "story": "Castle ke andar time-space warp hai! Einstein ki equations se warp calculate karo nahi to tum time mein stuck ho jao!",
+          "challenge": {
+            "type": "relativity_warp",
+            "problems": [
+              {
+                "problem": "1 kg mass completely energy mein convert ho. E = mc².",
+                "solution": "E = 1 × (3×10⁸)² = 9×10¹⁶ J — ye 2.5 billion kWh hai! Hiroshima bomb = 6×10¹³ J"
+              },
+              {
+                "problem": "Rocket 0.6c speed pe ja rahi hai. Earth pe 10 years — rocket mein kitne?",
+                "solution": "t' = 10 × √(1-0.36) = 10 × √0.64 = 10 × 0.8 = 8 years (time dilation)"
+              },
+              {
+                "problem": "GPS satellite 14000 km/h pe hai. Relativistic + gravitational correction = ~38 μs/day. Agar correct na karen to GPS error kitna?",
+                "solution": "38 μs × 3×10⁸ m/s = 11.4 km per day error! Isliye GPS mein GR+SR corrections hain"
+              }
+            ]
+          },
+          "reward": {
+            "xp": 300,
+            "coins": 200,
+            "badge": "Relativistic Thinker"
+          }
+        },
+        {
+          "level": 32,
+          "title": "The Protein Folding Enigma",
+          "type": "biochemistry_advanced",
+          "class": 12,
+          "topic": "Biomolecules — Proteins, Enzymes & Metabolism",
+          "science_concept": "Protein structure: Primary (amino acid sequence) → Secondary (α-helix, β-sheet) → Tertiary (3D shape) → Quaternary (multiple chains). Enzymes: biological catalysts, lower activation energy. Lock-and-key vs induced fit. ATP: energy currency.",
+          "story": "Castle mein ek diseased dragon hai — protein misfold ho gaya! (Like Alzheimer's in humans!). Sahi fold restore karo using biochemistry.",
+          "challenge": {
+            "type": "protein_puzzle",
+            "tasks": [
+              {
+                "task": "Protein structure levels order karo aur describe karo",
+                "solution": "1°: amino acid chain → 2°: local folding (helix/sheet via H-bonds) → 3°: overall 3D shape → 4°: multiple polypeptide chains"
+              },
+              {
+                "task": "Enzyme rate pe kya factors affect karte hain? Temperature optimum 37°C kyun?",
+                "solution": "T ↑ = rate ↑ until denaturation. 37°C = body temperature = maximum activity without protein unfolding. pH, substrate concentration, inhibitors also affect"
+              },
+              {
+                "task": "1 glucose molecule glycolysis + Krebs + oxidative phosphorylation se kitne ATP?",
+                "solution": "~36-38 ATP: Glycolysis (2 net ATP) + Pyruvate decarboxylation (6 ATP) + Krebs (2 ATP) + ETC (26-28 ATP)"
+              }
+            ]
+          },
+          "reward": {
+            "xp": 305,
+            "coins": 205,
+            "badge": "Biochem Master"
+          }
+        },
+        {
+          "level": 33,
+          "title": "The Fluid Dynamics Flood",
+          "type": "physics_fluid",
+          "class": 11,
+          "topic": "Fluid Mechanics — Bernoulli & Viscosity",
+          "science_concept": "Bernoulli's principle: P + ½ρv² + ρgh = constant. Fast flow = low pressure. Applications: airplane wings, carburetors, Venturi effect. Continuity: A1v1 = A2v2. Viscosity: fluid resistance to flow.",
+          "story": "Castle mein flood aa gaya! Drainage system design karo Bernoulli se — galat design = castle dub jayega!",
+          "challenge": {
+            "type": "flood_control",
+            "problems": [
+              {
+                "problem": "Pipe diameter 10cm → 5cm tak narrow hota hai. Velocity 2m/s se kitna hoga?",
+                "solution": "A1v1=A2v2 → π(0.05)²×2 = π(0.025)²×v2 → v2 = 8 m/s"
+              },
+              {
+                "problem": "Airplane wing: upper surface v=250m/s, lower surface v=200m/s. ρ=1.2 kg/m³. Pressure difference?",
+                "solution": "ΔP = ½ρ(v2²-v1²) = ½×1.2×(62500-40000) = 0.6×22500 = 13500 Pa = 13.5 kPa (this creates lift!)"
+              }
+            ]
+          },
+          "reward": {
+            "xp": 310,
+            "coins": 210,
+            "badge": "Fluid Commander"
+          }
+        },
+        {
+          "level": 34,
+          "title": "The Immunology War Room",
+          "type": "biology_immunology",
+          "class": 12,
+          "topic": "Human Immune System & Disease",
+          "science_concept": "Innate immunity: non-specific (skin, inflammation, phagocytes). Adaptive immunity: specific (B-cells make antibodies, T-cells kill infected cells). Memory cells: why vaccines work. Antigen-antibody specificity. HIV attacks CD4+ T-helper cells.",
+          "story": "Castle pe biological attack! Enemy ne virus release kiya. Tum immune system commander ho — deploy karo sahi cells!",
+          "challenge": {
+            "type": "immune_war_strategy",
+            "phases": [
+              {
+                "phase": 1,
+                "threat": "Bacteria breach skin",
+                "response": "Innate — neutrophils aur macrophages phagocytose bacteria. Inflammation: vasodilation, increased permeability",
+                "deploy": "Neutrophils first (most abundant WBC)"
+              },
+              {
+                "phase": 2,
+                "threat": "Virus enters cells",
+                "response": "Infected cell presents antigen → T-helper cell activates → Cytotoxic T-cell kills infected cell",
+                "deploy": "CD8+ Cytotoxic T-cells"
+              },
+              {
+                "phase": 3,
+                "threat": "New virus strain — no memory",
+                "response": "B-cells activated → plasma cells → antibodies (IgG, IgM, IgA). Primary response slow, secondary fast (memory B-cells)",
+                "deploy": "B-cells + Memory cell formation"
+              },
+              {
+                "phase": 4,
+                "threat": "Virus mutates to evade antibodies",
+                "response": "This is why flu vaccine changes yearly! HIV mutates too fast — no effective vaccine yet",
+                "lesson": "Antigenic drift vs antigenic shift"
+              }
+            ]
+          },
+          "reward": {
+            "xp": 315,
+            "coins": 215,
+            "badge": "Immune General"
+          }
+        },
+        {
+          "level": 35,
+          "title": "The Coordinate Geometry Labyrinth",
+          "type": "mathematics_coordinate",
+          "class": 11,
+          "topic": "3D Geometry & Vectors",
+          "science_concept": "3D coordinates (x,y,z). Distance formula in 3D: √(Δx²+Δy²+Δz²). Direction cosines. Dot product: A·B = |A||B|cosθ. Cross product: |A×B| = |A||B|sinθ (perpendicular vector). Vector equations of lines/planes.",
+          "story": "Castle ka labyrinth 3D space mein hai! Vectors use karke exit dhundho — galat direction = eternal loop!",
+          "challenge": {
+            "type": "3d_navigation",
+            "problems": [
+              {
+                "problem": "Points A(1,2,3) aur B(4,6,3). Distance AB?",
+                "solution": "d = √((4-1)²+(6-2)²+(3-3)²) = √(9+16+0) = √25 = 5 units"
+              },
+              {
+                "problem": "Vectors A = (3,4,0) aur B = (0,3,4). Angle between them?",
+                "solution": "A·B = 0+12+0 = 12; |A|=5, |B|=5; cosθ = 12/25; θ = 61.3°"
+              },
+              {
+                "problem": "Force vector F = (2,3,6) N. Ye kisi point pe 5 m displacement d = (6,3,2) m karta hai. Work done?",
+                "solution": "W = F·d = 2×6 + 3×3 + 6×2 = 12+9+12 = 33 J"
+              }
+            ]
+          },
+          "reward": {
+            "xp": 320,
+            "coins": 220,
+            "badge": "Spatial Navigator"
+          }
+        },
+        {
+          "level": 36,
+          "title": "The Communication Systems Tower",
+          "type": "physics_communication",
+          "class": 12,
+          "topic": "Communication Systems & EM Spectrum",
+          "science_concept": "EM spectrum: Radio → Microwave → IR → Visible → UV → X-ray → Gamma. Modulation: AM (amplitude), FM (frequency), PM (phase). Bandwidth, noise, signal-to-noise ratio. Optical fiber: total internal reflection.",
+          "story": "Castle ke communication tower ko hack kar liya! Signal restore karo — correct modulation aur frequency select karo!",
+          "challenge": {
+            "type": "signal_restoration",
+            "tasks": [
+              {
+                "task": "FM vs AM — mountainous terrain mein konsa better? Kyun?",
+                "solution": "FM — noise resistant (amplitude variations ignore hote hain), aur yeh geography se affect nahi hota as much. AM reflects off ionosphere — long range but noisy."
+              },
+              {
+                "task": "Optical fiber mein critical angle 42° hai. Light 30° angle pe hit kare — total internal reflection hogi?",
+                "solution": "30° < 42° (critical angle) — total internal reflection NAHI hogi, light escape karegi. Need > 42° for TIR"
+              },
+              {
+                "task": "Signal bandwidth 10 kHz, carrier 900 MHz. Transmitted frequency range?",
+                "solution": "890 MHz to 910 MHz (carrier ± bandwidth/2... actually 900 ± 0.005 MHz = 899.995 to 900.005 MHz for narrow band)"
+              }
+            ]
+          },
+          "reward": {
+            "xp": 325,
+            "coins": 225,
+            "badge": "Signal Restorer"
+          }
+        },
+        {
+          "level": 37,
+          "title": "The Thermite Reaction Riddle",
+          "type": "advanced_chemistry",
+          "class": 12,
+          "topic": "Metallurgy & Extraction of Metals",
+          "science_concept": "Metallurgy: ore → concentrate → extract → refine. Thermite: 2Al + Fe2O3 → Al2O3 + 2Fe + heat (3000°C!). Ellingham diagram: stability of oxides. Electrolytic reduction for reactive metals (Al, Na). Coke reduction for moderate metals (Fe, Zn).",
+          "story": "Castle ki iron gate band hai! Thermite reaction use karke tod do — lekin exactly sahi amount calculate karo nahi to blast!",
+          "challenge": {
+            "type": "thermite_calculation",
+            "reaction": "2Al + Fe₂O₃ → Al₂O₃ + 2Fe",
+            "tasks": [
+              {
+                "task": "160g Fe₂O₃ ke saath react karne ke liye kitna Al chahiye? (Al=27, Fe=56, O=16)",
+                "solution": "Molar mass Fe₂O₃ = 160 g/mol. 1 mol Fe₂O₃ needs 2 mol Al = 54g. 160g needs 54g Al."
+              },
+              {
+                "task": "Fe₂O₃ ko Al se reduce kyun kar sakte hain? (Activity series)",
+                "solution": "Al is more reactive than Fe — higher in activity series — Al displaces Fe from its oxide (Ellingham: Al₂O₃ more stable than Fe₂O₃ at high T)"
+              },
+              {
+                "task": "Agar Al₂O₃ extract karna ho to electrolysis kyun use karte hain? (Hall-Heroult process)",
+                "solution": "Al itna reactive hai ke koi bhi chemical agent isse reduce nahi kar sakta — sirf electrical energy se possible hai (electrolytic reduction in molten cryolite)"
+              }
+            ]
+          },
+          "reward": {
+            "xp": 330,
+            "coins": 230,
+            "badge": "Metallurgy Warrior"
+          }
+        },
+        {
+          "level": 38,
+          "title": "The Chaos Theory Puzzle Room",
+          "type": "mathematics_advanced",
+          "class": 12,
+          "topic": "Differential Equations & Mathematical Modelling",
+          "science_concept": "Differential equations: dy/dx = f(x,y). Separable equations, first order linear. Population growth: dP/dt = kP → P = P₀eᵏᵗ. Radioactive decay: same form. SIR model for epidemics. Newton's cooling law: dT/dt = -k(T-T∞).",
+          "story": "Puzzle room mein 4 mysteries hain — all connected by differential equations. Solve karo aur castle exit unlock!",
+          "challenge": {
+            "type": "differential_mysteries",
+            "mysteries": [
+              {
+                "mystery": "Bacteria 1000 se shuru, 2 hours mein 4000 ho gaye. 6 hours mein kitne?",
+                "solution": "dP/dt=kP → P=P₀eᵏᵗ. k=ln(4)/2=0.693. At t=6: P=1000×e^(0.693×6)=1000×64=64000 bacteria"
+              },
+              {
+                "mystery": "Coffee 90°C, room 20°C. 10 min mein 70°C. Newton cooling: when 40°C?",
+                "solution": "dT/dt=-k(T-20). T=20+70e^(-kt). At t=10, 70=20+70e^(-10k) → e^(-10k)=50/70 → k=0.0336. For T=40: 40=20+70e^(-0.0336t) → t=44 min"
+              },
+              {
+                "mystery": "Parachutist terminal velocity equation: m(dv/dt) = mg - kv. At terminal velocity (dv/dt=0), v kya hai?",
+                "solution": "0 = mg - kv → v_terminal = mg/k (weight balances drag)"
+              }
+            ]
+          },
+          "reward": {
+            "xp": 335,
+            "coins": 235,
+            "badge": "Mathematical Modeller"
+          }
+        },
+        {
+          "level": 39,
+          "title": "The Stellar Astrophysics Chamber",
+          "type": "astrophysics",
+          "class": 12,
+          "topic": "Stars, Nuclear Fusion & Cosmology",
+          "science_concept": "Stars: main sequence, red giants, white dwarfs, neutron stars, black holes. HR diagram: temperature vs luminosity. Fusion in sun: 4H → He + 2e⁺ + 2ν + energy. Black holes: Schwarzschild radius Rs = 2GM/c². Hubble's law: v = H₀d.",
+          "story": "Castle ke stars chamber mein stellar evolution ke puzzles hain! Ek dying star ko diagnose karo — kya hoga iski death pe?",
+          "challenge": {
+            "type": "stellar_diagnosis",
+            "star_profiles": [
+              {
+                "star": "Star A: Mass = 0.5 solar masses, cool, dim",
+                "fate": "Red dwarf → slowly fades → Black dwarf (trillions of years)"
+              },
+              {
+                "star": "Star B: Mass = 1 solar mass (like our Sun)",
+                "fate": "Main sequence → Red giant → Planetary nebula → White dwarf"
+              },
+              {
+                "star": "Star C: Mass = 20 solar masses, very hot, bright",
+                "fate": "Main sequence → Red supergiant → Supernova explosion → Neutron star or Black hole"
+              }
+            ],
+            "calculation": {
+              "problem": "Schwarzschild radius of Sun (M=2×10³⁰ kg, G=6.67×10⁻¹¹, c=3×10⁸)?",
+              "solution": "Rs = 2GM/c² = 2×6.67×10⁻¹¹×2×10³⁰/(9×10¹⁶) = 2.67×10²⁰/9×10¹⁶ = 2970 m ≈ 3 km! (Sun would need to be compressed to 3km sphere to become black hole)"
+            }
+          },
+          "reward": {
+            "xp": 340,
+            "coins": 240,
+            "badge": "Stellar Architect"
+          }
+        },
+        {
+          "level": 40,
+          "title": "The Pre-Final Boss: Castle Guardian",
+          "type": "boss_battle_elite",
+          "class": "11-12",
+          "topic": "Ultimate Mixed Science",
+          "story": "Castle Guardian — 3 mega-challenges. Har challenge 3 parts hai. Perfect score = access to throne room!",
+          "boss_challenges": [
+            {
+              "category": "Physics",
+              "questions": [
+                {
+                  "q": "De Broglie wavelength of electron at 10⁶ m/s?",
+                  "a": "λ=h/mv=6.63×10⁻³⁴/(9.1×10⁻³¹×10⁶)=7.28×10⁻¹⁰ m"
+                },
+                {
+                  "q": "Transformer 220V to 11kV, primary coil 200 turns. Secondary turns?",
+                  "a": "N2=N1×V2/V1=200×11000/220=10000 turns"
+                }
+              ]
+            },
+            {
+              "category": "Chemistry",
+              "questions": [
+                {
+                  "q": "Faraday's law: 0.1A, 1 hour, deposit Ag (M=108, n=1). Mass?",
+                  "a": "m=MIt/nF=108×0.1×3600/96500=0.404 g"
+                },
+                {
+                  "q": "Benzene (C₆H₆) mein hybridization kya hai? Shape?",
+                  "a": "sp² hybridized carbon; planar hexagonal ring; resonance structures — all C-C bonds equal length (intermediate single-double)"
+                }
+              ]
+            },
+            {
+              "category": "Biology",
+              "questions": [
+                {
+                  "q": "PCR (Polymerase Chain Reaction) mein 3 steps kya hain?",
+                  "a": "1. Denaturation (94°C — DNA strands separate) 2. Annealing (55°C — primers bind) 3. Extension (72°C — Taq polymerase copies DNA)"
+                },
+                {
+                  "q": "Insulin ki discovery kab aur kisne ki?",
+                  "a": "1921-22, Frederick Banting aur Charles Best, University of Toronto"
+                }
+              ]
+            }
+          ],
+          "reward": {
+            "xp": 800,
+            "coins": 700,
+            "badge": "Castle Guardian Defeated",
+            "unlock": "Throne Room — Levels 41-50"
+          }
+        },
+        {
+          "level": 41,
+          "title": "Throne Room Level 1: The Grand Unification",
+          "type": "interdisciplinary_supreme",
+          "class": "All",
+          "topic": "Physics meets Chemistry meets Biology",
+          "story": "Throne Room mein sabse creative challenges hain — interdisciplinary real-world problems!",
+          "challenge": {
+            "type": "real_world_problem",
+            "scenario": "Electric car design karo — physics, chemistry, biology all use karo",
+            "sub_problems": [
+              {
+                "domain": "Electrochemistry",
+                "problem": "Li-ion battery: anode LiC₆, cathode LiCoO₂. Average voltage 3.7V, capacity 100 Ah. Energy stored?",
+                "solution": "E = V × Q = 3.7 × 100 = 370 Wh = 0.37 kWh per cell"
+              },
+              {
+                "domain": "Physics - Mechanics",
+                "problem": "Car mass 1500 kg, accelerates from 0 to 100 km/h in 5 seconds. Power required?",
+                "solution": "v=27.8m/s; KE=½×1500×(27.8)²=579210 J; P=E/t=579210/5=115842 W ≈ 116 kW"
+              },
+              {
+                "domain": "Biology - Ergonomics",
+                "problem": "Driver ki reaction time 0.25 sec. Car 100 km/h pe chal rahi hai. Brakes se pehle kitna distance cover hoga?",
+                "solution": "d = v×t = 27.8×0.25 = 6.95 ≈ 7 meters of reaction distance!"
+              }
+            ]
+          },
+          "reward": {
+            "xp": 400,
+            "coins": 300,
+            "badge": "Grand Unifier"
+          }
+        },
+        {
+          "level": 42,
+          "title": "Throne Room 2: The Climate Science Crisis",
+          "type": "environmental_science",
+          "class": "10-12",
+          "topic": "Climate Change — Science Behind It",
+          "science_concept": "Greenhouse effect: CO₂, CH₄, N₂O absorb IR radiation. Carbon footprint. Ocean acidification: CO₂ + H₂O → H₂CO₃. Albedo effect. Stefan-Boltzmann: Earth's energy balance.",
+          "story": "Throne room ka AC system global warming se disturbed hai! Science use karo aur climate system fix karo.",
+          "challenge": {
+            "type": "climate_calculation",
+            "problems": [
+              {
+                "problem": "Preindustrial CO₂: 280 ppm. Current: 420 ppm. Percent increase?",
+                "solution": "(420-280)/280 × 100 = 50% increase since industrial revolution"
+              },
+              {
+                "problem": "CO₂ + H₂O → H₂CO₃. Ocean pH historically 8.2, now 8.1. Ye kya change hai H⁺ concentration mein?",
+                "solution": "pH scale log₁₀ scale hai. ΔpH = 0.1 → [H⁺] increase = 10^0.1 = 1.26 = 26% more acidic!"
+              },
+              {
+                "problem": "Ek tree per year 21 kg CO₂ absorb karta hai. 1 billion trees lagao to per year kitna CO₂?",
+                "solution": "21 × 10⁹ kg = 21 million tonnes CO₂ — global emissions 37 billion tonnes hain, ye sirf 0.057% hai!"
+              }
+            ]
+          },
+          "reward": {
+            "xp": 410,
+            "coins": 310,
+            "badge": "Climate Scientist"
+          }
+        },
+        {
+          "level": 43,
+          "title": "Throne Room 3: The Genetics Engineering Lab",
+          "type": "biotechnology",
+          "class": 12,
+          "topic": "Biotechnology — CRISPR & Gene Editing",
+          "science_concept": "CRISPR-Cas9: Cas9 protein + guide RNA = molecular scissors. DNA cut karo, gene add/remove/edit karo. Applications: genetic diseases, agriculture, biofuels. Ethics: designer babies controversy. PCR: copy DNA segments. GMO crops.",
+          "story": "Castle mein ek genetic disease phail rahi hai! CRISPR use karke faulty gene fix karo — lekin ethical decisions bhi karni hain!",
+          "challenge": {
+            "type": "crispr_decision",
+            "gene_problem": {
+              "disease": "Sickle cell anemia — HBB gene mein single point mutation (GAG → GTG, glutamate → valine)",
+              "crispr_fix": "Guide RNA design karo jo HBB mutation site ko target kare. Cas9 DNA cut kare. Correct sequence insert ho."
+            },
+            "ethical_dilemmas": [
+              {
+                "dilemma": "Kya parents ko apne unborn child ka IQ gene edit karne ka haq hai?",
+                "perspectives": [
+                  "For: eliminate suffering",
+                  "Against: designer babies, inequality, unknown long-term effects",
+                  "Your call as Legend!"
+                ]
+              },
+              {
+                "dilemma": "Mosquito population CRISPR se extinct karo — malaria khatam. Lekin ecosystem pe kya effect?",
+                "perspectives": [
+                  "Pro: millions of lives saved",
+                  "Con: 3500+ species dependent on mosquitoes — birds, fish, bats",
+                  "Decision requires systems thinking"
+                ]
+              }
+            ]
+          },
+          "reward": {
+            "xp": 420,
+            "coins": 320,
+            "badge": "Gene Editor"
+          }
+        },
+        {
+          "level": 44,
+          "title": "Throne Room 4: The Artificial Intelligence Nexus",
+          "type": "computer_science_ai",
+          "class": 12,
+          "topic": "Basics of AI, Neural Networks & Algorithms",
+          "science_concept": "AI = machine learning + deep learning. Neural network: input layer → hidden layers → output. Backpropagation: gradient descent optimize karta hai. Algorithms: sorting (O(n log n) for merge sort), Big O notation. Boolean logic: AND, OR, NOT, XOR gates.",
+          "story": "Castle ka AI system rogue ho gaya! Algorithms fix karo aur AI ko sahi task pe set karo!",
+          "challenge": {
+            "type": "algorithm_debug",
+            "problems": [
+              {
+                "problem": "Merge sort 8 elements sort kare. Steps aur comparisons count karo.",
+                "solution": "Log₂(8) = 3 levels. Total comparisons: O(n log n) = 8×3 = 24 max comparisons. Much better than bubble sort O(n²) = 64!"
+              },
+              {
+                "problem": "Binary search: sorted array [2,5,8,12,16,23,38,56]. Search 23. Kitne steps?",
+                "solution": "Step 1: mid=16 (index 4) < 23, go right. Step 2: mid=38 (index 6) > 23, go left. Step 3: 23 found! Only 3 steps vs 6 for linear search."
+              },
+              {
+                "problem": "Logic gate: (A AND B) OR (NOT C). A=1, B=0, C=1. Output?",
+                "solution": "A AND B = 0; NOT C = 0; 0 OR 0 = 0"
+              }
+            ]
+          },
+          "reward": {
+            "xp": 430,
+            "coins": 330,
+            "badge": "Algorithm Master"
+          }
+        },
+        {
+          "level": 45,
+          "title": "Throne Room 5: The Space Mission Control",
+          "type": "applied_physics_space",
+          "class": 12,
+          "topic": "Orbital Mechanics & Space Science",
+          "science_concept": "Orbital velocity: v = √(GM/r). Escape velocity: v = √(2GM/r). Kepler's laws. Rocket propulsion: F = mv_exhaust × dm/dt. ISS orbit: ~400 km altitude, 7.66 km/s, 90 min period. Hohmann transfer orbit.",
+          "story": "Castle se ek rocket launch karna hai — moon mission! Calculate karo orbital mechanics aur launch window!",
+          "challenge": {
+            "type": "mission_control",
+            "problems": [
+              {
+                "problem": "Earth ka orbital velocity at surface? (G=6.67×10⁻¹¹, M=6×10²⁴, R=6.4×10⁶)",
+                "solution": "v = √(GM/R) = √(6.67×10⁻¹¹×6×10²⁴/6.4×10⁶) = √(6.25×10⁷) = 7906 m/s ≈ 7.9 km/s"
+              },
+              {
+                "problem": "Escape velocity from Earth?",
+                "solution": "v_esc = √2 × v_orbital = 1.414 × 7906 = 11.18 km/s (that's why rockets need so much fuel!)"
+              },
+              {
+                "problem": "Satellite orbital period at altitude 400 km? (R_earth=6400km, use T²∝r³)",
+                "solution": "r = 6800 km; T = 2π√(r³/GM) = 2π√(6800³×10⁹/4×10¹⁴) = 2π√(7.7×10⁶) = 5541 s ≈ 92 min ≈ ISS period ✓"
+              }
+            ]
+          },
+          "reward": {
+            "xp": 440,
+            "coins": 340,
+            "badge": "Mission Commander"
+          }
+        },
+        {
+          "level": 46,
+          "title": "Throne Room 6: The Human Body System Sync",
+          "type": "applied_biology_medical",
+          "class": 12,
+          "topic": "Integrated Body Systems — Physiology",
+          "science_concept": "Heart: SA node → AV node → Bundle of His → Purkinje fibers. Blood pressure: systolic/diastolic. Kidney: filtration, reabsorption, secretion. Hormones: negative feedback (thyroid, insulin/glucagon). Immune checkpoint.",
+          "story": "Castle mein ek medical emergency! Har body system fail ho raha hai. Diagnose aur treat karo using integrated physiology!",
+          "challenge": {
+            "type": "medical_diagnosis",
+            "cases": [
+              {
+                "symptoms": "Extreme thirst, frequent urination, blood glucose 350 mg/dL (normal 80-120)",
+                "diagnosis": "Type 2 Diabetes — cells insulin resistant, glucose cannot enter cells",
+                "mechanism": "Insulin binds receptor → GLUT4 transporters → glucose uptake. In T2D: receptor downregulated",
+                "treatment": "Metformin (decreases hepatic glucose output), lifestyle change, possibly insulin"
+              },
+              {
+                "symptoms": "Fatigue, cold intolerance, weight gain, TSH high, T3/T4 low",
+                "diagnosis": "Hypothyroidism — thyroid gland underactive",
+                "mechanism": "TSH ↑ (pituitary trying to stimulate) but thyroid can't respond → negative feedback broken",
+                "treatment": "Levothyroxine (synthetic T4)"
+              }
+            ]
+          },
+          "reward": {
+            "xp": 450,
+            "coins": 350,
+            "badge": "Medical Scientist"
+          }
+        },
+        {
+          "level": 47,
+          "title": "Throne Room 7: The Nanotechnology Frontier",
+          "type": "advanced_science_nano",
+          "class": "12-beyond",
+          "topic": "Nanotechnology & Materials Science",
+          "science_concept": "1 nanometer = 10⁻⁹ m. Nanoparticles: quantum effects dominate. Carbon nanotubes: 100× stronger than steel, conductive. Graphene: 2D carbon, amazing conductor. Surface area increases dramatically at nano scale. Drug delivery: nanoparticles target cancer cells.",
+          "story": "Castle ke top pe ek nano-lab hai! Future technology understand karo — yahan science fiction science fact ban jaata hai!",
+          "challenge": {
+            "type": "nano_exploration",
+            "thought_experiments": [
+              {
+                "concept": "Nano cube vs bulk cube",
+                "problem": "1cm cube ko 1nm cubes mein tod do. Surface area ka ratio kya hoga?",
+                "solution": "Original SA = 6cm². Each nano cube SA = 6×(10⁻⁷)² cm² = 6×10⁻¹⁴ cm². Number of nano cubes = (10⁻²/10⁻⁷)³ = 10¹⁵. Total SA = 10¹⁵ × 6×10⁻¹⁴ = 60 cm² — 10× more surface area! This is why nano catalysts are so efficient."
+              },
+              {
+                "concept": "Carbon nanotube",
+                "problem": "CNT ka diameter 1nm, length 1μm. Aspect ratio kya hai? Kyun useful hai?",
+                "solution": "Ratio = 1000nm/1nm = 1000:1. High aspect ratio means excellent for composites, conductors, field emission. Graphene = same carbon but flat sheet — best known conductor at room temperature."
+              }
+            ]
+          },
+          "reward": {
+            "xp": 460,
+            "coins": 360,
+            "badge": "Nano Pioneer"
+          }
+        },
+        {
+          "level": 48,
+          "title": "Throne Room 8: The Paradox Chamber",
+          "type": "critical_thinking_science",
+          "class": "All",
+          "topic": "Scientific Paradoxes & Thought Experiments",
+          "science_concept": "Schrodinger's cat: quantum superposition. Fermi paradox: where are aliens? Zeno's paradox: infinity aur calculus. Twin paradox: special relativity. Maxwell's demon: thermodynamics vs information. Olbers' paradox: infinite universe → bright sky?",
+          "story": "Paradox Chamber mein logic-breaking puzzles hain! Solve karo using science — koi bhi ek paradox select karo aur uska scientific resolution explain karo.",
+          "challenge": {
+            "type": "paradox_resolution",
+            "paradoxes": [
+              {
+                "name": "Schrodinger's Cat",
+                "paradox": "Cat ek box mein hai quantum poison ke saath. Kya cat alive ya dead hai jab box band hai?",
+                "resolution": "Quantum superposition macroscopic scale pe nahi apply hoti — decoherence. Observation/measurement wavefunction collapse karta hai. Many-worlds interpretation: both states exist in separate branches."
+              },
+              {
+                "name": "Fermi Paradox",
+                "paradox": "Universe mein billions of stars, Earth-like planets — kahan hain aliens? SETI kuch nahi detect kiya.",
+                "resolution": "Great Filter theory, Dark Forest, Zoo hypothesis, We are early civilizations, Communication methods different, Distance too vast (light speed limit)"
+              },
+              {
+                "name": "Zeno's Paradox (Achilles & Tortoise)",
+                "paradox": "Achilles tortoise ko kabhi nahi pakad sakta — infinite steps!",
+                "resolution": "Infinite series ka finite sum! ½ + ¼ + ⅛ + ... = 1. Calculus (limits) ne Zeno ko 2000 saal baad solve kiya."
+              },
+              {
+                "name": "Olbers' Paradox",
+                "paradox": "Infinite stars hain to raat ka sky bright kyun nahi?",
+                "resolution": "Universe finite age (13.8 billion years) — light from distant stars hasn't reached us yet! Also universe expanding — redshift dims far light."
+              }
+            ]
+          },
+          "reward": {
+            "xp": 470,
+            "coins": 370,
+            "badge": "Paradox Solver"
+          }
+        },
+        {
+          "level": 49,
+          "title": "Throne Room 9: The Ultimate Synthesis",
+          "type": "synthesis_challenge",
+          "class": "All",
+          "topic": "Everything Connected — Physics + Chemistry + Biology + Math",
+          "story": "Ek ultimate real-world design challenge: Ek sustainable Mars colony design karo — using ALL science!",
+          "challenge": {
+            "type": "design_challenge_mars",
+            "modules": [
+              {
+                "module": "Life Support (Biology)",
+                "task": "Oxygen kahan se aayegi? Mars ka atmosphere 95% CO₂.",
+                "solution": "Plants (photosynthesis) + MOXIE device (electrolysis: CO₂ → CO + O₂). Close-loop system: human CO₂ → plants → O₂ → humans"
+              },
+              {
+                "module": "Energy (Physics)",
+                "task": "Power source for colony? Mars sunlight 43% of Earth.",
+                "solution": "Solar panels (calculate: Mars gets ~590 W/m², need 10× more area than Earth panels for same power) + nuclear RTG backup"
+              },
+              {
+                "module": "Water (Chemistry)",
+                "task": "Water sources on Mars?",
+                "solution": "Polar ice caps (frozen CO₂ + H₂O ice). Subsurface liquid water discovered! Electrolysis for H₂ fuel too."
+              },
+              {
+                "module": "Construction (Materials Science)",
+                "task": "Building material from Mars soil?",
+                "solution": "Martian regolith (soil) — sintered with heat to make bricks. Sulphur concrete (no water needed!). Underground habitats for radiation protection."
+              },
+              {
+                "module": "Communication (Physics)",
+                "task": "Earth-Mars signal delay kya hoga at maximum separation?",
+                "solution": "Max distance = 401 million km. t = d/c = 4×10¹¹/3×10⁸ = 1337 seconds ≈ 22 minutes delay one-way!"
+              }
+            ]
+          },
+          "reward": {
+            "xp": 490,
+            "coins": 400,
+            "badge": "Synthesis Legend"
+          }
+        },
+        {
+          "level": 50,
+          "title": "THE FINAL BOSS: The Omniscient Oracle",
+          "type": "final_boss_ultimate",
+          "class": "All (5-12)",
+          "topic": "The Complete Brain Journey",
+          "story": "Tum Legend ban chuke ho! Lekin Oracle ek final test leta hai — ek se zyada sahi answer nahi hoga. Har question ki depth nahi, breadth check hogi. Ek ek question life aur universe ke baare mein — answers mein science, logic, aur creativity sabka use karo!",
+          "oracle_challenges": [
+            {
+              "level_no": 1,
+              "question": "Ek question: Kya hai wo cheez jo duniya mein sab se common element hai (universe mein) aur zindagi ke liye bhi zaroori hai?",
+              "answer": "Hydrogen — universe ka 75% mass, aur water (H₂O) mein, DNA mein, organic molecules mein hota hai",
+              "science": "Big Bang nucleosynthesis, stellar fusion"
+            },
+            {
+              "level_no": 2,
+              "question": "Agar tum 1 billion times shrink ho jao, tum kahan honge?",
+              "answer": "1 billion = 10⁹. Human height ~1.7m. 1.7m/10⁹ = 1.7×10⁻⁹ m = 1.7 nm — protein size! You'd be inside a cell, watching proteins fold!",
+              "science": "Scale of universe"
+            },
+            {
+              "level_no": 3,
+              "question": "Einstein ki sabse badi 'mistake' kya thi — jo actually sahi nikli?",
+              "answer": "Cosmological constant (Λ) — Einstein ne dark energy explain karne ke liye use kiya, phir consider kiya 'mistake', lekin 1998 mein accelerating universe discover hua — Λ was right all along!",
+              "science": "Cosmology, general relativity"
+            },
+            {
+              "level_no": 4,
+              "question": "DNA double helix discovery mein sirf Watson-Crick kyun famous hain jabke Rosalind Franklin ka X-ray data crucial tha?",
+              "answer": "Sexism in science — Franklin's Photo 51 X-ray was shown to Watson without her permission. She deserved Nobel prize but died in 1958 (4 years before Nobel awarded). Nobel is not given posthumously.",
+              "science": "History of science, ethics"
+            },
+            {
+              "level_no": 5,
+              "question": "Is game mein tumne 50 levels mein kya seekha? Ek 5-word summary do.",
+              "answer": "Open answer — the Oracle accepts any thoughtful response that connects concepts across domains. Examples: 'Everything is connected through equations' or 'Nature follows mathematical patterns always'",
+              "science": "Meta-learning and synthesis"
+            }
+          ],
+          "final_reward": {
+            "xp": 1000,
+            "coins": 1000,
+            "badge": "🏆 LEGEND — NeuroQuest Champion",
+            "title": "The Omniscient Scholar",
+            "certificate": "This student has completed all 50 levels of NeuroQuest — demonstrating mastery of Class 5-12 science concepts through creative, interdisciplinary thinking.",
+            "easter_egg": "Hidden message in first letters of all world names: K-C-M-V-F = Knowledge Changes Minds, Virtually Forever 🧠"
+          }
+        }
+      ]
+    }
+  ],
+  "game_mechanics": {
+    "lives_system": {
+      "starting_lives": 3,
+      "regain": "1 life per 10 correct answers",
+      "game_over": "0 lives = restart current world"
+    },
+    "xp_system": {
+      "level_up": "Every 500 XP = rank upgrade",
+      "bonus_xp": "Speed bonus: 50% extra if solved in half the time"
+    },
+    "streak_system": {
+      "daily_streak": "Play daily for bonus coins",
+      "7_day": "50 bonus coins",
+      "30_day": "200 bonus coins + exclusive badge"
+    },
+    "hint_system": {
+      "hints_per_level": 2,
+      "cost": "20 coins per hint",
+      "hint_types": [
+        "Concept reminder",
+        "Formula hint",
+        "Similar example"
+      ]
+    },
+    "leaderboard": {
+      "types": [
+        "Daily",
+        "Weekly",
+        "All-time",
+        "Class-wise (5 to 12)"
+      ]
+    },
+    "achievements": [
+      {
+        "name": "Speed Demon",
+        "condition": "Complete any level in under 30 seconds",
+        "badge": "⚡"
+      },
+      {
+        "name": "No Hints",
+        "condition": "Complete a world without using hints",
+        "badge": "🧠"
+      },
+      {
+        "name": "Perfect World",
+        "condition": "3 stars on all levels in a world",
+        "badge": "⭐⭐⭐"
+      },
+      {
+        "name": "Science Polymath",
+        "condition": "Complete levels from all 6 science domains",
+        "badge": "🔬"
+      },
+      {
+        "name": "Daily Warrior",
+        "condition": "30 day streak",
+        "badge": "🔥"
+      },
+      {
+        "name": "Legend of Legends",
+        "condition": "Complete level 50 + all achievements",
+        "badge": "👑"
+      }
+    ]
+  }
+}
